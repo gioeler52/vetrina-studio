@@ -137,8 +137,8 @@ const VERTICALS = {
     defaultSector: "Studio Dentistico",
     placeholderName: "Es. Studio Cavour",
     reels: [
+      { kind: "video", tag: "REEL · CON AUDIO", duration: "00:12", loc: "COMO · FISIOTERAPIA", sector: "Fisioterapia / Osteopatia", title: "Street Interview · Cervicale", img: "assets/poster-fisio-como.jpg", videoSrc: "assets/reel-fisio-como.mp4", igUrl: "https://www.instagram.com/vaetrixita/reel/DhYg9uuKGqe/", lines: [{ tc: "00:01", text: "“A chi manderesti questo video a Como?”" }, { tc: "00:05", text: "“Al mio amico con la cervicale bloccata da 6 mesi ma prende solo Oki!”" }, { tc: "00:10", text: "“Smetti di prendere pastiglie e vai da un fisio vero!”" }] },
       { kind: "photo", tag: "DENTISTI", duration: "00:36", loc: "VIA RECCHI 7 · COMO", sector: "Studio Dentistico", title: "Prima Visita", img: "assets/preview-dentista.jpg", videoSrc: "", lines: [{ tc: "00:04", text: "“Studio dentistico chiaro sui tempi a Como? Via Fratelli Recchi 7.”" }, { tc: "00:18", text: "“Igiene, allineatori e prima visita senza fretta.”" }, { tc: "00:30", text: "“Scrivici su WhatsApp per questa settimana.”" }] },
-      { kind: "photo", tag: "FISIOTERAPIA", duration: "00:38", loc: "VIA 5 GIORNATE 72 · COMO", sector: "Fisioterapia / Osteopatia", title: "Cervicale & Schiena", img: "assets/preview-fisioterapia.jpg", videoSrc: "", lines: [{ tc: "00:04", text: "“Cervicale o lombare bloccata? Aspettare non risolve.”" }, { tc: "00:18", text: "“In Via Cinque Giornate 72 trattiamo la causa vera.”" }, { tc: "00:31", text: "“Prenota la valutazione su WhatsApp.”" }] },
       { kind: "photo", tag: "ESTETICA", duration: "00:32", loc: "VIA BORSIERI 15 · COMO", sector: "Centro Estetico / Benessere", title: "Skincare & Viso", img: "assets/preview-estetica.jpg", videoSrc: "", lines: [{ tc: "00:03", text: "“Risultati veri sul viso già dalla prima seduta a Como.”" }, { tc: "00:15", text: "“Percorsi su misura in Via Borsieri 15.”" }, { tc: "00:26", text: "“4 slot rimasti questa settimana: scrivici in DM.”" }] },
       { kind: "photo", tag: "SALONI", duration: "00:30", loc: "VIA AUGUADRI 10 · COMO", sector: "Parrucchiere / Barber", title: "Colore & Taglio", img: "assets/preview-parrucchiere.jpg", videoSrc: "", lines: [{ tc: "00:03", text: "“Nuova luce ai capelli senza stravolgere il tuo stile.”" }, { tc: "00:14", text: "“Slot dedicati mar–gio in Via Auguadri 10.”" }, { tc: "00:24", text: "“Blocca il tuo orario con un messaggio.”" }] },
       { kind: "photo", tag: "TATUATORI", duration: "00:34", loc: "VIA ANZANI 39 · COMO", sector: "Studio Tatuaggi / Piercing", title: "Agenda Aperta", img: "assets/preview-tatuatore.jpg", videoSrc: "", lines: [{ tc: "00:04", text: "“Agenda del mese aperta in Via Anzani 39 a Como.”" }, { tc: "00:16", text: "“Fine-line e progetti custom disegnati su misura.”" }, { tc: "00:27", text: "“Mandaci l’idea in DM prima che chiuda il mese.”" }] },
@@ -153,7 +153,7 @@ const VERTICALS = {
     defaultSector: "Fisioterapia / Osteopatia",
     placeholderName: "Es. Studio Fisio Como",
     reels: [
-      { kind: "photo", tag: "VALUTAZIONE", duration: "00:38", loc: "VIA 5 GIORNATE 72 · COMO", sector: "Fisioterapia / Osteopatia", title: "Schiena & Cervicale", img: "assets/preview-fisioterapia.jpg", videoSrc: "", lines: [{ tc: "00:04", text: "“Cervicale bloccata o mal di schiena ogni settimana?”" }, { tc: "00:18", text: "“In Via Cinque Giornate 72 partiamo dalla causa vera.”" }, { tc: "00:31", text: "“Scrivici su WhatsApp per gli orari liberi.”" }] },
+      { kind: "video", tag: "REEL · CON AUDIO", duration: "00:12", loc: "COMO · FISIOTERAPIA", sector: "Fisioterapia / Osteopatia", title: "Street Interview · Cervicale", img: "assets/poster-fisio-como.jpg", videoSrc: "assets/reel-fisio-como.mp4", igUrl: "https://www.instagram.com/vaetrixita/reel/DhYg9uuKGqe/", lines: [{ tc: "00:01", text: "“A chi manderesti questo video a Como?”" }, { tc: "00:05", text: "“Al mio amico con la cervicale bloccata da 6 mesi ma prende solo Oki!”" }, { tc: "00:10", text: "“Smetti di prendere pastiglie e vai da un fisio vero!”" }] },
       { kind: "review", tag: "5 STELLE", duration: "00:34", loc: "CANTÙ · GOOGLE MAPS", sector: "Fisioterapia / Osteopatia", title: "Recensioni Pazienti", bigQuote: "“Dopo 6 mesi fermo, in 4 sedute sono tornato a correre.”", subMeta: "4,9 ★ Google", img: "assets/preview-fisioterapia.jpg", videoSrc: "", lines: [{ tc: "00:03", text: "“Oltre 100 pazienti a 5 stelle su Google.”" }, { tc: "00:16", text: "“Percorso chiaro fin dalla prima valutazione.”" }, { tc: "00:28", text: "“Prenota ora in un messaggio.”" }] },
       { kind: "kinetic", tag: "HOOK & TV", duration: "00:32", loc: "9:16 + 16:9", sector: "Fisioterapia / Osteopatia", title: "Stop Antinfiammatori", bigQuote: "Collo bloccato tre mattine a settimana?", subMeta: "Reels + TV Sala d’Attesa", img: "assets/preview-fisioterapia.jpg", videoSrc: "", lines: [{ tc: "00:04", text: "“L’antinfiammatorio copre il segnale, non risolve.”" }, { tc: "00:16", text: "“Fisioterapia, osteopatia e postura su misura.”" }, { tc: "00:26", text: "“Blocca la tua valutazione questa settimana.”" }] },
     ],
@@ -241,12 +241,36 @@ const VERTICALS = {
   const heroReel = v.reels[0];
   if (heroReel) {
     const hImg = document.getElementById("hero-card-img");
+    const hTrig = document.getElementById("hero-card-trigger");
     if (hImg) { hImg.src = assetUrl(heroReel.img); hImg.alt = heroReel.title; }
+    if (heroReel.videoSrc && hTrig) {
+      hTrig.classList.add("is-live-video");
+      const hv = document.createElement("video");
+      hv.src = assetUrl(heroReel.videoSrc);
+      hv.poster = assetUrl(heroReel.img);
+      hv.autoplay = true;
+      hv.muted = true;
+      hv.loop = true;
+      hv.playsInline = true;
+      hv.setAttribute("muted", "");
+      hv.setAttribute("playsinline", "");
+      hv.preload = "metadata";
+      hv.setAttribute("aria-hidden", "true");
+      if (hImg) {
+        hImg.hidden = true;
+        hTrig.insertBefore(hv, hImg);
+      } else {
+        hTrig.prepend(hv);
+      }
+      hv.play().catch(() => {
+        hv.hidden = true;
+        if (hImg) hImg.hidden = false;
+      });
+    }
     setText("hero-card-tag", heroReel.tag);
     setText("hero-card-time", heroReel.duration);
     setText("hero-card-loc", heroReel.loc);
     setText("hero-card-title", heroReel.title);
-    const hTrig = document.getElementById("hero-card-trigger");
     if (hTrig) hTrig.addEventListener("click", () => openPlayer(0));
   }
 
@@ -280,7 +304,8 @@ const VERTICALS = {
       const card = document.createElement("button");
       card.type = "button";
       const kind = r.kind || "photo";
-      card.className = `reel-card${kind === "review" ? " reel-card-review" : ""}${kind === "kinetic" ? " reel-card-kinetic" : ""}`;
+      const hasLiveVideo = Boolean(r.videoSrc);
+      card.className = `reel-card${kind === "review" ? " reel-card-review" : ""}${kind === "kinetic" ? " reel-card-kinetic" : ""}${hasLiveVideo ? " is-live-video" : ""}`;
       card.setAttribute("aria-label", `Guarda ${r.title}`);
 
       if (kind === "review" || kind === "kinetic") {
@@ -294,6 +319,20 @@ const VERTICALS = {
             <span class="reel-big-quote">${r.bigQuote}</span>
             <span class="reel-review-meta">${r.subMeta}</span>
           </div>
+          <div class="reel-card-bottom">
+            <span class="reel-loc">${r.loc}</span>
+            <strong class="reel-title">${r.title}</strong>
+          </div>
+        `;
+      } else if (hasLiveVideo) {
+        card.innerHTML = `
+          <video class="reel-video" src="${assetUrl(r.videoSrc)}" poster="${assetUrl(r.img)}" autoplay muted loop playsinline preload="metadata"></video>
+          <div class="reel-scrim" aria-hidden="true"></div>
+          <div class="reel-card-top">
+            <span class="reel-tag">${r.tag}</span>
+            <span class="reel-time">${r.duration}</span>
+          </div>
+          <span class="reel-play" aria-hidden="true"></span>
           <div class="reel-card-bottom">
             <span class="reel-loc">${r.loc}</span>
             <strong class="reel-title">${r.title}</strong>
@@ -326,8 +365,9 @@ const VERTICALS = {
     nextWall.addEventListener("click", () => reelGrid.scrollBy({ left: 300, behavior: "smooth" }));
   }
 
-  // Modal Player
+  // Modal Player (Real 1080p/720p Audio Video + Editorial Preview Fallback)
   const modal = document.getElementById("reel-modal");
+  const playerBox = modal ? modal.querySelector(".player") : null;
   const pImg = document.getElementById("player-img");
   const pVid = document.getElementById("player-video");
   const pLoc = document.getElementById("player-loc");
@@ -336,8 +376,46 @@ const VERTICALS = {
   const pCap = document.getElementById("player-caption");
   const pToggle = document.getElementById("player-toggle");
   const pBars = document.querySelectorAll("#player-bars i");
+  const pNav = modal ? modal.querySelector(".player-nav") : null;
+  const pBottom = modal ? modal.querySelector(".player-bottom") : null;
+
+  const pMute = document.createElement("button");
+  pMute.type = "button";
+  pMute.className = "p-btn p-btn-mute";
+  pMute.textContent = "Audio ON";
+  pMute.hidden = true;
+  if (pNav && document.getElementById("player-next")) {
+    pNav.insertBefore(pMute, document.getElementById("player-next"));
+  }
+
+  const pIgLink = document.createElement("a");
+  pIgLink.className = "player-ig-link";
+  pIgLink.target = "_blank";
+  pIgLink.rel = "noopener noreferrer";
+  pIgLink.textContent = "Vedi pubblicato su @vaetrixita ↗";
+  pIgLink.hidden = true;
+  if (pBottom) pBottom.appendChild(pIgLink);
 
   let curReel = 0, curLine = 0, playing = true, timer = null;
+
+  const fmtTime = (sec) => {
+    const s = Math.max(0, Math.floor(sec || 0));
+    return `00:${String(s).padStart(2, "0")}`;
+  };
+
+  function syncMuteUI() {
+    pMute.textContent = pVid.muted ? "Muto" : "Audio ON";
+    pMute.classList.toggle("is-muted", pVid.muted);
+  }
+
+  pVid.addEventListener("timeupdate", () => {
+    const r = v.reels[curReel];
+    if (!r || !r.videoSrc || modal.hidden) return;
+    const dur = pVid.duration || 12;
+    const pct = Math.min(100, (pVid.currentTime / dur) * 100);
+    if (pBars[0]) pBars[0].style.width = `${pct}%`;
+    pTc.textContent = `${fmtTime(pVid.currentTime)} / ${fmtTime(dur)}`;
+  });
 
   function renderLine() {
     const r = v.reels[curReel];
@@ -348,29 +426,79 @@ const VERTICALS = {
   }
   function startLoop() {
     if (timer) window.clearInterval(timer);
-    playing = true; pToggle.textContent = "Pausa";
+    const r = v.reels[curReel];
+    playing = true;
+    pToggle.textContent = "Pausa";
+    if (r && r.videoSrc) {
+      pVid.play().catch(() => {});
+      return;
+    }
     timer = window.setInterval(() => { curLine = (curLine + 1) % v.reels[curReel].lines.length; renderLine(); }, 3000);
   }
   function stopLoop() {
     if (timer) window.clearInterval(timer);
-    timer = null; playing = false; pToggle.textContent = "Riprendi";
+    timer = null;
+    playing = false;
+    pToggle.textContent = "Riprendi";
+    if (v.reels[curReel] && v.reels[curReel].videoSrc) pVid.pause();
   }
   function loadReel(idx) {
+    if (timer) { window.clearInterval(timer); timer = null; }
     curReel = (idx + v.reels.length) % v.reels.length;
     curLine = 0;
     const r = v.reels[curReel];
     pLoc.textContent = r.loc;
     pSector.textContent = r.sector;
     if (r.videoSrc) {
-      pImg.hidden = true; pVid.hidden = false; pVid.src = assetUrl(r.videoSrc); pVid.play().catch(() => {});
+      if (playerBox) playerBox.classList.add("is-live-video");
+      if (pNav) pNav.classList.add("has-mute");
+      pImg.hidden = true;
+      pCap.hidden = true;
+      pMute.hidden = false;
+      pVid.hidden = false;
+      pVid.poster = assetUrl(r.img);
+      pVid.src = assetUrl(r.videoSrc);
+      pVid.currentTime = 0;
+      pVid.muted = false;
+      syncMuteUI();
+      if (pBars[0]) pBars[0].style.width = "0%";
+      pTc.textContent = `00:00 / ${r.duration}`;
+      pIgLink.hidden = !r.igUrl;
+      if (r.igUrl) pIgLink.href = r.igUrl;
+      playing = true;
+      pToggle.textContent = "Pausa";
+      const playPromise = pVid.play();
+      if (playPromise && typeof playPromise.catch === "function") {
+        playPromise.catch(() => {
+          pVid.muted = true;
+          syncMuteUI();
+          pVid.play().catch(() => {});
+        });
+      }
     } else {
-      pVid.pause(); pVid.hidden = true; pImg.hidden = false; pImg.src = assetUrl(r.img); pImg.alt = r.title;
+      if (playerBox) playerBox.classList.remove("is-live-video");
+      if (pNav) pNav.classList.remove("has-mute");
+      pVid.pause();
+      pVid.removeAttribute("src");
+      pVid.hidden = true;
+      pMute.hidden = true;
+      pIgLink.hidden = true;
+      pCap.hidden = false;
+      pImg.hidden = false;
+      pImg.src = assetUrl(r.img);
+      pImg.alt = r.title;
+      renderLine();
+      startLoop();
     }
-    renderLine(); startLoop();
   }
   function openPlayer(idx) { modal.hidden = false; document.body.style.overflow = "hidden"; loadReel(idx); }
-  function closePlayer() { stopLoop(); pVid.pause(); modal.hidden = true; document.body.style.overflow = ""; }
+  function closePlayer() { stopLoop(); pVid.pause(); pVid.muted = true; modal.hidden = true; document.body.style.overflow = ""; }
 
+  pMute.addEventListener("click", () => {
+    pVid.muted = !pVid.muted;
+    syncMuteUI();
+    if (!pVid.muted && pVid.paused) { playing = true; pToggle.textContent = "Pausa"; pVid.play().catch(() => {}); }
+  });
   document.getElementById("player-close").addEventListener("click", closePlayer);
   document.getElementById("modal-bg").addEventListener("click", closePlayer);
   document.getElementById("player-prev").addEventListener("click", () => loadReel(curReel - 1));
