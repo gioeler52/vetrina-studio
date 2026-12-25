@@ -5,11 +5,11 @@
    ========================================================================== */
 
 const VETRIX_CONFIG = {
-  brandName: "VETRIX",
-  contactEmail: "ciao@vetrix.it",
+  brandName: "VAETRIX",
+  contactEmail: "vaetrix.rix@gmail.com",
   instagramHandle: "",
   whatsappNumber: "",
-  legalLine: "VETRIX Studio · Produzione video verticali e Ads locali.",
+  legalLine: "VAETRIX · Produzione video verticali e Ads locali.",
   stripeLinks: {
     prova: "",
     start: "",
@@ -197,11 +197,11 @@ const PLANS_MONTHLY = [
 
 const VERTICALS = {
   all: {
-    eyebrow: "VETRIX — PRODUZIONE VIDEO VERTICALI & ADS LOCALI",
+    eyebrow: "VAETRIX · PRODUZIONE VIDEO VERTICALI & ADS LOCALI",
     headline: "Stanco di pagare €1.200/mese per fare balletti imbarazzanti davanti allo smartphone?",
-    lead: "Con Vetrix non muovi un dito. Non ti filmi. Non scrivi una parola. Produciamo video verticali ad altissima qualità e campagne Ads locali su misura per chi lavora con le persone e con il corpo. Pronti in 48 ore.",
+    lead: "Con Vaetrix non muovi un dito. Non ti filmi. Non scrivi una parola. Produciamo video verticali di altissima qualità e campagne Ads locali su misura per chi lavora con le persone e con il corpo. Pronti in 48 ore.",
     reelHeading: "Esempi reali per i 5 settori che serviamo.",
-    compareHeading: "Agenzie da €1.200/mese contro Vetrix: la differenza è imbarazzante.",
+    compareHeading: "Agenzie da €1.200/mese contro Vaetrix: la differenza è netta.",
     compareLead: "Mentre tu lavori dieci ore al giorno, lo studio nella via accanto ti porta via i clienti con due Reel fatti bene. Noi ribaltiamo la partita in 48 ore.",
     oldRole: "Studi locali e PMI",
     defaultSector: "Studio Dentistico",
@@ -223,9 +223,9 @@ const VERTICALS = {
   },
 
   fisioterapisti: {
-    eyebrow: "VETRIX / PER STUDI DI FISIOTERAPIA E OSTEOPATIA",
+    eyebrow: "VAETRIX · PER STUDI DI FISIOTERAPIA E OSTEOPATIA",
     headline: "Stanco di pagare €1.200/mese ad agenzie che ti fanno fare balletti imbarazzanti davanti allo smartphone?",
-    lead: "Lavori dieci ore al giorno col corpo e con i pazienti. Con Vetrix non muovi un dito: non ti filmi, non scrivi una riga. Produciamo video verticali autorevoli e campagne Ads locali per portare nuove valutazioni nel tuo studio in 48 ore.",
+    lead: "Lavori dieci ore al giorno col corpo e con i pazienti. Con Vaetrix non muovi un dito: non ti filmi, non scrivi una riga. Produciamo video verticali autorevoli e campagne Ads locali per portare nuove valutazioni nel tuo studio in 48 ore.",
     reelHeading: "Solo formati costruiti per studi di fisioterapia e osteopatia.",
     compareHeading: "Mentre sei al lettino, il centro nella via accanto si prende chi cerca “fisioterapista” su Google.",
     compareLead: "Chi ha male alla schiena o alla cervicale guarda 3 profili in 30 secondi e chiama quello che sembra più chiaro e affidabile. Noi ti rendiamo quel profilo senza toglierti 5 minuti di lavoro.",
@@ -246,11 +246,11 @@ const VERTICALS = {
   },
 
   dentisti: {
-    eyebrow: "VETRIX / PER STUDI DENTISTICI E ODONTOIATRIA",
+    eyebrow: "VAETRIX · PER STUDI DENTISTICI E ODONTOIATRIA",
     headline: "Mentre sei alla poltrona, lo studio nella via accanto ti porta via i pazienti con due video fatti bene.",
-    lead: "Basta agenzie da €1.500/mese che bloccano lo studio mezza giornata o ti chiedono di fare il creator. Con Vetrix non fai nulla: produciamo video puliti, autorevoli e conformi alla comunicazione sanitaria, più campagne locali per portare nuove prime visite.",
+    lead: "Basta agenzie da €1.500/mese che bloccano lo studio mezza giornata o ti chiedono di fare il creator. Con Vaetrix non fai nulla: produciamo video puliti, autorevoli e conformi alla comunicazione sanitaria, più campagne locali per portare nuove prime visite.",
     reelHeading: "Solo formati pensati per studi dentistici e cliniche odontoiatriche.",
-    compareHeading: "Un solo paziente su allineatori o impianti vale €2.500+. Dieci video Vetrix costano €400.",
+    compareHeading: "Un solo paziente su allineatori o impianti vale €2.500+. Dieci video Vaetrix costano €400.",
     compareLead: "Chi cerca un dentista nella tua città sceglie prima di tutto di fidarsi. Un profilo fermo a foto vecchie regala pazienti agli studi organizzati — noi sistemiamo la tua presenza in 48 ore.",
     defaultSector: "Studio Dentistico",
     placeholderName: "Es. Studio Dentistico Rossi",
@@ -269,7 +269,7 @@ const VERTICALS = {
   },
 
   estetica: {
-    eyebrow: "VETRIX / PER CENTRI ESTETICI, SKINCARE E BENESSERE",
+    eyebrow: "VAETRIX · PER CENTRI ESTETICI, SKINCARE E BENESSERE",
     headline: "Hai trattamenti da €200 e buchi vuoti dal martedì al giovedì. E il tuo profilo è fermo a due foto.",
     lead: "Non servono troupe costose né ore perse a riprenderti col telefono a fine giornata. Produciamo video verticali magnetici e campagne Ads mirate sulle donne della tua città per riempire le cabine ogni settimana.",
     reelHeading: "Solo formati ad alta conversione per centri estetici e skincare.",
@@ -292,9 +292,9 @@ const VERTICALS = {
   },
 
   saloni: {
-    eyebrow: "VETRIX / PER PARRUCCHIERI, HAIR SALON E BARBER SHOP",
+    eyebrow: "VAETRIX · PER PARRUCCHIERI, HAIR SALON E BARBER SHOP",
     headline: "Stanco di vedere il salone meno bravo di te sempre pieno solo perché pubblica Reels ogni settimana?",
-    lead: "Sei in piedi tutto il giorno tra tagli, colore e clienti. Con Vetrix non devi filmarti, montare nulla o pagare €1.000/mese ad agenzie lente: produciamo noi i tuoi video verticali e le campagne locali in 48 ore.",
+    lead: "Sei in piedi tutto il giorno tra tagli, colore e clienti. Con Vaetrix non devi filmarti, montare nulla o pagare €1.000/mese ad agenzie lente: produciamo noi i tuoi video verticali e le campagne locali in 48 ore.",
     reelHeading: "Solo formati fatti per riempire poltrone in salone e barberia.",
     compareHeading: "Dieci video pronti a €400: ti bastano 3 nuove clienti colore per rientrare subito.",
     compareLead: "Perfetti per lanciare nuovi trattamenti, riempire i buchi infrasettimanali e farti scoprire dai nuovi residenti della tua città.",
@@ -315,9 +315,9 @@ const VERTICALS = {
   },
 
   tatuatori: {
-    eyebrow: "VETRIX / PER STUDI DI TATUAGGI E PIERCING",
+    eyebrow: "VAETRIX · PER STUDI DI TATUAGGI E PIERCING",
     headline: "Le storie scritte “agenda aperta” muoiono in 24 ore. Un video fatto bene ti riempie il mese.",
-    lead: "Basta agenzie che ti propongono format ridicoli o prezzi da €1.200/mese. Con Vetrix non perdi tempo davanti alla camera: produciamo video essenziali, curati e Ads locali che portano richieste vere per progetti custom, fine-line e flash day.",
+    lead: "Basta agenzie che ti propongono format ridicoli o prezzi da €1.200/mese. Con Vaetrix non perdi tempo davanti alla camera: produciamo video essenziali, curati e Ads locali che portano richieste vere per progetti custom, fine-line e flash day.",
     reelHeading: "Solo estetica pulita e formati pensati per studi di tatuaggi.",
     compareHeading: "Ti basta 1 solo tatuaggio medio per ripagare l’intero pacchetto da 10 video.",
     compareLead: "Zero cliché da biker anni ’90: comunicazione pulita, credibile e curata che attira clienti disposti a pagare il tuo lavoro senza trattare sul prezzo.",
@@ -357,6 +357,41 @@ const VERTICALS = {
   setText("reel-heading", v.reelHeading);
   setText("compare-heading", v.compareHeading);
   setText("compare-lead", v.compareLead);
+
+  // Hydrate hero right featured gallery reel card with THIS vertical's primary reel
+  const heroReel = v.reels[0];
+  if (heroReel) {
+    const hImg = document.getElementById("hero-card-img");
+    if (hImg) {
+      hImg.src = assetUrl(heroReel.img);
+      hImg.alt = heroReel.title;
+    }
+    setText("hero-card-tag", heroReel.tag);
+    setText("hero-card-time", heroReel.duration);
+    setText("hero-card-loc", heroReel.loc);
+    setText("hero-card-title", heroReel.title);
+    const hTrig = document.getElementById("hero-card-trigger");
+    if (hTrig) hTrig.addEventListener("click", () => openPlayer(0));
+  }
+
+  // Subtle reveal on scroll
+  const revEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const ro = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("is-in");
+            ro.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    revEls.forEach((el) => ro.observe(el));
+  } else {
+    revEls.forEach((el) => el.classList.add("is-in"));
+  }
 
   const nameInput = document.getElementById("f-name");
   if (nameInput) nameInput.placeholder = v.placeholderName;
@@ -612,7 +647,7 @@ const VERTICALS = {
         <ul class="plan-ul">
           ${p.features.map((f) => `<li>${f}</li>`).join("")}
         </ul>
-        <button type="button" class="btn ${p.featured ? "btn-white" : "btn-black"} btn-full" data-pick-mode="${billingMode}" data-pick-id="${p.id}">${p.cta}</button>
+        <button type="button" class="btn ${p.featured ? "btn-gold" : "btn-black"} btn-full" data-pick-mode="${billingMode}" data-pick-id="${p.id}">${p.cta}</button>
       `;
       card.querySelector("button").addEventListener("click", () => {
         setOrderMode(billingMode, p.id);
@@ -812,7 +847,7 @@ const VERTICALS = {
     return {
       subject: `Richiesta ${plan.name} — ${name}`,
       body: [
-        `RICHIESTA VETRIX (${orderMode === "monthly" ? "MENSILE" : "UNA TANTUM"})`,
+        `RICHIESTA VAETRIX (${orderMode === "monthly" ? "MENSILE" : "UNA TANTUM"})`,
         `Pacchetto: ${plan.name} (€${plan.price})`,
         `Gestione Ads UGC Locali: ${adsOn ? (isBundle ? "Sì — Bundle €550/mese" : "Sì (+€250/mese)") : "No"}`,
         `Consegna Express 24h: ${expOn ? "Sì (+€20)" : "No"}`,
