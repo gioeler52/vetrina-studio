@@ -3,517 +3,269 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VETRIX — Video verticali ad alta conversione per studi e attività locali</title>
-  <meta name="description" content="Produciamo video brevi ad alto impatto per dentisti, fisioterapisti, saloni, barber, tatuatori e centri estetici. Zero riprese nel tuo locale. Consegna in 48 ore da €50." />
-  <meta property="og:title" content="VETRIX — Video che fermano lo scroll. Clienti nuovi nel tuo studio." />
-  <meta property="og:description" content="Produzione video chiavi in mano per studi e attività locali in Italia. Consegna in 48 ore. Parti da €50 (100% scalabile sul pacchetto da 10 video a €400)." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#08080a" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080A'/%3E%3Cpath d='M16 17h9.5l6.5 22.5L38.5 17H48L36.2 49H27.8L16 17Z' fill='%23FFFFFF'/%3E%3Ccircle cx='49' cy='46' r='4.5' fill='%23FF3B1F'/%3E%3C/svg%3E" />
+  <title>VETRIX — Video verticali e Ads locali per studi e attività</title>
+  <meta name="description" content="Stanco di pagare €1.200/mese ad agenzie lente? Con Vetrix non ti filmi e non scrivi una parola: video verticali pronti in 48 ore da €50, 3 video a €129, 10 video a €400." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230B0B0B'/%3E%3Cpath d='M16 17h9.5l6.5 22.5L38.5 17H48L36.2 49H27.8L16 17Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-vertical="all" data-base="">
   <a class="skip-link" href="#main">Salta al contenuto</a>
 
-  <!-- Floating Dark Glass Header -->
   <header class="header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Vetrix Home">
-        <span class="brand-mark" aria-hidden="true">
-          <span class="rec-dot"></span>
-        </span>
-        <span class="brand-name">VETRIX</span>
+      <a href="./" class="brand">
+        <span class="brand-word">VETRIX</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-sub">Video &amp; Ads Locali</span>
       </a>
 
-      <nav class="nav" aria-label="Menu principale">
-        <a href="#showreel">Showreel</a>
+      <nav class="nav" aria-label="Navigazione principale">
+        <a href="#esempi">Esempi</a>
         <a href="#confronto">Confronto</a>
         <a href="#formati">Formati</a>
         <a href="#pacchetti">Pacchetti</a>
+        <a href="#ads">Ads UGC</a>
         <a href="#faq">FAQ</a>
       </nav>
 
-      <div class="header-cta">
-        <a href="#pacchetti" class="btn btn-white btn-sm">Inizia da €50</a>
-        <button class="burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu">
-          <span></span>
-          <span></span>
+      <div class="header-actions">
+        <a href="#pacchetti" class="btn btn-black btn-sm">Inizia da €50</a>
+        <button class="burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span>
         </button>
       </div>
     </div>
 
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <div class="container mobile-menu-inner">
-        <a href="#showreel">Showreel</a>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#esempi">Esempi video</a>
         <a href="#confronto">Confronto</a>
         <a href="#formati">Formati</a>
-        <a href="#pacchetti">Pacchetti &amp; Prezzi</a>
+        <a href="#pacchetti">Pacchetti &amp; Mensile</a>
+        <a href="#ads">Gestione Ads Locali</a>
         <a href="#faq">Domande frequenti</a>
-        <a href="#ordina" class="btn btn-white btn-full">Blocca il tuo pacchetto &rarr;</a>
+        <a href="#ordina" class="btn btn-black btn-full">Richiedi ora &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Clean Vertical Switcher Bar -->
+    <div class="vertical-bar">
+      <div class="container vertical-bar-inner">
+        <a class="v-link" data-v="all" href="./">Tutti i settori</a>
+        <a class="v-link" data-v="dentisti" href="dentisti/">Dentisti</a>
+        <a class="v-link" data-v="fisioterapisti" href="fisioterapisti/">Fisioterapisti</a>
+        <a class="v-link" data-v="estetica" href="estetica/">Centri Estetici</a>
+        <a class="v-link" data-v="saloni" href="saloni/">Parrucchieri &amp; Barber</a>
+        <a class="v-link" data-v="tatuatori" href="tatuatori/">Tatuatori</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO: Dark Cinema + Immediate 6-Reel Vertical Showcase -->
-    <section class="hero" id="showreel">
+    <!-- HERO -->
+    <section class="hero">
       <div class="container">
         <div class="hero-top">
-          <div class="pill-live">
-            <span class="rec-dot rec-dot-pulse" aria-hidden="true"></span>
-            <span>PRODUZIONE VIDEO VERTICALI &middot; CONSEGNA 48H</span>
-          </div>
-
-          <h1 class="hero-title">
-            Video che fermano lo scroll.<br />
-            <span class="title-dim">Clienti nuovi nel tuo studio.</span>
-          </h1>
-
-          <p class="hero-sub">
-            Produciamo video brevi di altissima qualità per dentisti, saloni, fisioterapisti, tatuatori e centri estetici. Zero troupe nel locale, zero imbarazzo davanti alla camera. File pronti in 48 ore.
+          <span class="eyebrow eyebrow-signal" id="hero-eyebrow">VETRIX — PRODUZIONE VIDEO VERTICALI &amp; ADS LOCALI</span>
+          <h1 class="hero-title" id="hero-title">Stanco di pagare €1.200/mese per fare balletti imbarazzanti davanti allo smartphone?</h1>
+          <p class="hero-lead" id="hero-lead">
+            Con Vetrix non muovi un dito. Non ti filmi. Non scrivi una parola. Produciamo video verticali ad altissima qualità e campagne Ads locali su misura per chi lavora con le persone e con il corpo. Pronti in 48 ore.
           </p>
-
-          <div class="hero-buttons">
-            <a href="#pacchetti" class="btn btn-white btn-lg">Vedi pacchetti da €50 &rarr;</a>
-            <button type="button" class="btn btn-dark-outline btn-lg" id="hero-open-reel">
-              <span class="play-tri" aria-hidden="true"></span>
-              Guarda un esempio live
-            </button>
-          </div>
-
-          <div class="hero-proof">
-            <div class="proof-pill"><strong>48 ore</strong> consegna media</div>
-            <div class="proof-sep" aria-hidden="true"></div>
-            <div class="proof-pill"><strong>€40/video</strong> nel pacchetto Dominio</div>
-            <div class="proof-sep" aria-hidden="true"></div>
-            <div class="proof-pill"><strong>0 ore</strong> di riprese nel tuo studio</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6-Card Vertical 9:16 Showreel Strip (Swipeable on Mobile, Cinema Wall on Desktop) -->
-      <div class="reel-wall-wrap">
-        <div class="container reel-wall-head">
-          <span class="mono-label">TOCCA UNA SCHEDA PER APRIRE L'ANTEPRIMA REEL</span>
-          <div class="wall-arrows" aria-hidden="true">
-            <button type="button" class="icon-circle" id="wall-prev" aria-label="Scorri a sinistra">&larr;</button>
-            <button type="button" class="icon-circle" id="wall-next" aria-label="Scorri a destra">&rarr;</button>
+          <div class="hero-cta-row">
+            <a href="#pacchetti" class="btn btn-black btn-lg">Vedi i pacchetti da €50 &rarr;</a>
+            <button type="button" class="btn btn-outline btn-lg" id="hero-watch-btn">Guarda un esempio</button>
           </div>
         </div>
 
-        <div class="reel-wall" id="reel-wall" role="region" aria-label="Esempi di formati video verticali">
-          <!-- Cards populated cleanly from app.js so every card opens the interactive player -->
-        </div>
+        <dl class="hero-metrics">
+          <div class="metric-item">
+            <dt>Consegna standard</dt>
+            <dd>48 ore</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Pacchetto Start</dt>
+            <dd>3 video a €129</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Pacchetto Dominio</dt>
+            <dd>10 video a €400</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Riprese nel tuo studio</dt>
+            <dd>Zero richieste</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <!-- Infinite Niche Ticker -->
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        <span>STUDI DENTISTICI</span><span class="m-dot">&bull;</span>
-        <span>CENTRI ESTETICI</span><span class="m-dot">&bull;</span>
-        <span>PARRUCCHIERI</span><span class="m-dot">&bull;</span>
-        <span>BARBER SHOP</span><span class="m-dot">&bull;</span>
-        <span>FISIOTERAPIA &amp; OSTEOPATIA</span><span class="m-dot">&bull;</span>
-        <span>TATUATORI &amp; PIERCING</span><span class="m-dot">&bull;</span>
-        <span>CLINICHE WELLNESS</span><span class="m-dot">&bull;</span>
-        <span>STUDI DENTISTICI</span><span class="m-dot">&bull;</span>
-        <span>CENTRI ESTETICI</span><span class="m-dot">&bull;</span>
-        <span>PARRUCCHIERI</span><span class="m-dot">&bull;</span>
-        <span>BARBER SHOP</span><span class="m-dot">&bull;</span>
-        <span>FISIOTERAPIA &amp; OSTEOPATIA</span><span class="m-dot">&bull;</span>
-        <span>TATUATORI &amp; PIERCING</span><span class="m-dot">&bull;</span>
-        <span>CLINICHE WELLNESS</span><span class="m-dot">&bull;</span>
-      </div>
-    </div>
+    <!-- REAL PHOTOGRAPHIC 9:16 REELS STRIP -->
+    <section class="reel-section" id="esempi">
+      <div class="container">
+        <div class="reel-head">
+          <div>
+            <span class="eyebrow">FORMATO 9:16 &middot; TOCCA PER APRIRE L’ANTEPRIMA</span>
+            <h2 id="reel-heading">Esempi reali per i 5 settori che serviamo.</h2>
+          </div>
+          <div class="reel-controls">
+            <button type="button" class="ctrl-btn" id="reel-prev" aria-label="Precedente">&larr;</button>
+            <button type="button" class="ctrl-btn" id="reel-next" aria-label="Successivo">&rarr;</button>
+          </div>
+        </div>
 
-    <!-- STARK WHITE SECTION: Brutal Comparison (Vetrix vs Agenzia/Videomaker Classico) -->
-    <section class="section-light" id="confronto">
+        <div class="reel-grid" id="reel-grid"></div>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="section" id="confronto">
       <div class="container">
         <div class="sec-head">
           <div>
-            <span class="kicker-dark">IL CONFRONTO CHE CONTA</span>
-            <h2 class="h2-dark">Perché spendere €1.200/mese quando puoi avere 10 video pronti a €400?</h2>
+            <span class="eyebrow eyebrow-signal">LA VERITÀ SUI PREVENTIVI IN ITALIA</span>
+            <h2 id="compare-heading">Agenzie da €1.200/mese contro Vetrix: la differenza è imbarazzante.</h2>
           </div>
-          <p class="sec-lead-dark">
-            Chi cerca un dentista, un parrucchiere o un fisioterapista nella tua città guarda tre profili in trenta secondi e prenota da quello che sembra più vivo e affidabile. Noi ti mettiamo davanti ai concorrenti senza bloccarti la giornata.
+          <p class="sec-lead" id="compare-lead">
+            Mentre tu lavori dieci ore al giorno, lo studio nella via accanto ti porta via i clienti con due Reel fatti bene. Noi ribaltiamo la partita in 48 ore.
           </p>
         </div>
 
         <div class="compare-grid">
-          <!-- Traditional Agency (Muted) -->
-          <div class="compare-card compare-old">
-            <div class="compare-head">
-              <span class="compare-badge-old">Il vecchio metodo</span>
-              <h3>Videomaker &amp; Agenzie Classiche</h3>
-            </div>
-            <ul class="compare-list">
-              <li>
-                <span class="c-icon c-no" aria-hidden="true">&times;</span>
-                <div>
-                  <strong>€600 – €1.500 ogni mese</strong>
-                  <span>Spesso con vincoli contrattuali da 6 o 12 mesi e costi extra per trasferte.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-no" aria-hidden="true">&times;</span>
-                <div>
-                  <strong>Mezza giornata di studio bloccata</strong>
-                  <span>Devi liberare la poltrona o il salone per luci, microfoni e decine di ciak sbagliati.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-no" aria-hidden="true">&times;</span>
-                <div>
-                  <strong>Devi metterci per forza la faccia</strong>
-                  <span>Se non ami stare davanti a una telecamera, rimandi per mesi e il profilo resta fermo.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-no" aria-hidden="true">&times;</span>
-                <div>
-                  <strong>2 – 4 settimane di attesa</strong>
-                  <span>Quando arrivano i video la tua offerta del mese è già passata.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-no" aria-hidden="true">&times;</span>
-                <div>
-                  <strong>Preventivi opachi</strong>
-                  <span>Chiamate infinite solo per scoprire quanto costa davvero un singolo pacchetto.</span>
-                </div>
-              </li>
+          <div class="compare-box compare-old">
+            <span class="compare-label">Quello che ti vendono gli altri</span>
+            <h3>Videomaker &amp; Agenzie Classiche</h3>
+            <ul class="compare-ul">
+              <li><span class="c-mark c-no">&times;</span><div><strong>€600 – €1.500 ogni mese</strong><span>Contratti da 6–12 mesi e preventivi gonfiati per fare video tiepidi.</span></div></li>
+              <li><span class="c-mark c-no">&times;</span><div><strong>Mezza giornata di studio bloccata</strong><span>Luci, treppiedi, rumore e appuntamenti spostati per registrare 4 clip.</span></div></li>
+              <li><span class="c-mark c-no">&times;</span><div><strong>Ti costringono a metterci la faccia</strong><span>Devi imparare copioni e fare balletti o trend ridicoli tra un cliente e l’altro.</span></div></li>
+              <li><span class="c-mark c-no">&times;</span><div><strong>3 settimane di attesa</strong><span>Quando ti consegnano i file l’offerta del mese è già passata.</span></div></li>
             </ul>
           </div>
 
-          <!-- Vetrix (Elevated Obsidian Card) -->
-          <div class="compare-card compare-vetrix">
-            <div class="compare-head">
-              <span class="compare-badge-new"><span class="rec-dot"></span> Metodo Vetrix</span>
-              <h3>Produzione Vetrix · Chiavi in mano</h3>
-            </div>
-            <ul class="compare-list">
-              <li>
-                <span class="c-icon c-yes" aria-hidden="true">&#10003;</span>
-                <div>
-                  <strong>€40 – €50 a video, pagamento una tantum</strong>
-                  <span>Parti con 1 prova a €50 (100% scalabile) o prendi 10 video completi a €400.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-yes" aria-hidden="true">&#10003;</span>
-                <div>
-                  <strong>Zero riprese nel tuo locale</strong>
-                  <span>Non spostiamo una sedia e non fermiamo neanche un appuntamento.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-yes" aria-hidden="true">&#10003;</span>
-                <div>
-                  <strong>Volti espressivi e testi persuasivi inclusi</strong>
-                  <span>Scriviamo ogni parola sulla tua via, i tuoi servizi e il tono della tua clientela.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-yes" aria-hidden="true">&#10003;</span>
-                <div>
-                  <strong>Consegna rapida in 48 ore</strong>
-                  <span>File Full HD pronti per Instagram Reels, TikTok, Google Maps, WhatsApp e TV.</span>
-                </div>
-              </li>
-              <li>
-                <span class="c-icon c-yes" aria-hidden="true">&#10003;</span>
-                <div>
-                  <strong>Esclusiva di comune (max 2 studi)</strong>
-                  <span>Non produciamo contenuti identici per tutta la tua concorrenza della stessa via.</span>
-                </div>
-              </li>
+          <div class="compare-box compare-vetrix">
+            <span class="compare-label">Il metodo Vetrix</span>
+            <h3>Produzione Vetrix · Zero Sbatti</h3>
+            <ul class="compare-ul">
+              <li><span class="c-mark c-yes">&#10003;</span><div><strong>Parti da €50 (o 3 video a €129)</strong><span>Nessun vincolo. Se prendi 10 video paghi solo €40 l’uno con 4 bonus inclusi.</span></div></li>
+              <li><span class="c-mark c-yes">&#10003;</span><div><strong>Zero riprese nel tuo locale</strong><span>Non spostiamo una sedia e non ti facciamo perdere cinque minuti di lavoro.</span></div></li>
+              <li><span class="c-mark c-yes">&#10003;</span><div><strong>Non devi comparire in camera</strong><span>Scriviamo ogni script sulla tua via e sui tuoi servizi, curando volti, ritmo e montaggio.</span></div></li>
+              <li><span class="c-mark c-yes">&#10003;</span><div><strong>Consegna garantita in 48 ore</strong><span>File Full HD senza watermark pronti per Reels, TikTok, Google Maps, WhatsApp e Ads.</span></div></li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- DARK SECTION: The 4 High-Converting Video Formats (Bento Grid) -->
-    <section class="section-dark" id="formati">
+    <!-- 4 WINNING FORMATS -->
+    <section class="section section-paper" id="formati">
       <div class="container">
         <div class="sec-head">
           <div>
-            <span class="kicker-light">COSTRUITI PER FAR PRENOTARE</span>
-            <h2 class="h2-light">Non facciamo “video carini”.<br />Facciamo i 4 formati che portano clienti.</h2>
+            <span class="eyebrow">COSA PRODUCIAMO PER TE</span>
+            <h2>Quattro formati costruiti per farti prenotare, non per fare arredamento.</h2>
           </div>
-          <p class="sec-lead-light">
-            Ogni pacchetto combina i formati che trasformano uno sconosciuto della tua zona in una telefonata o un messaggio WhatsApp.
+          <p class="sec-lead">
+            Ogni video ha un obiettivo preciso: fermare chi abita nella tua città, costruire fiducia in trenta secondi e portarlo su WhatsApp o al telefono.
           </p>
         </div>
 
-        <div class="bento-grid">
-          <article class="bento-card bento-wide">
-            <div class="bento-top">
-              <span class="bento-num">01</span>
-              <span class="bento-tag">Fissato in alto + Google Maps</span>
-            </div>
-            <h3>Il Video “Dove Siamo &amp; Perché Noi”</h3>
-            <p>
-              In 35 secondi chiarisce subito dove ti trovi (con la tua via esatta in sovrimpressione), cosa fai meglio degli altri e come prenotare. È il primo video che vede chi ti cerca su Instagram o Google.
-            </p>
-            <div class="bento-hook">
-              <span class="mono-dim">ESEMPIO HOOK:</span> “Cerchi uno studio curato a Como senza liste d’attesa infinite? Siamo in Via Fratelli Recchi 7...”
-            </div>
-          </article>
+        <div class="formats-grid" id="formats-grid"></div>
+      </div>
+    </section>
 
-          <article class="bento-card">
-            <div class="bento-top">
-              <span class="bento-num">02</span>
-              <span class="bento-tag">Fiducia immediata</span>
-            </div>
-            <h3>Video Recensioni 5 Stelle</h3>
-            <p>
-              Hai già decine di recensioni Google a 5 stelle che nessuno scorre. Le trasformiamo in video brevi e puliti che abbattono ogni diffidenza prima della prima visita.
-            </p>
-          </article>
+    <!-- PRICING WITH TOGGLE (UNA TANTUM | MENSILE) -->
+    <section class="section" id="pacchetti">
+      <div class="container">
+        <div class="pricing-top">
+          <div class="pricing-top-copy">
+            <span class="eyebrow eyebrow-signal">PREZZI CHIARI &middot; ZERO PREVENTIVI NASCOSTI</span>
+            <h2>Scegli il pacchetto una tantum o attiva il mensile.</h2>
+            <p>Puoi partire anche con 1 video Prova a €50 o 3 video Start a €129 (invece di €150). Un solo cliente nuovo ripaga l’intero investimento.</p>
+          </div>
 
-          <article class="bento-card">
-            <div class="bento-top">
-              <span class="bento-num">03</span>
-              <span class="bento-tag">Riempi l'agenda</span>
-            </div>
-            <h3>Promo &amp; Apertura Slot</h3>
-            <p>
-              Perfetti per riempire i giorni più scarichi (martedì–giovedì), lanciare trattamenti ad alto margine o annunciare l’apertura prenotazioni del mese.
-            </p>
-          </article>
+          <div class="billing-switch" role="group" aria-label="Tipo di pacchetto">
+            <button type="button" class="switch-btn is-active" data-mode="onetime" aria-pressed="true">Pacchetti Una Tantum</button>
+            <button type="button" class="switch-btn" data-mode="monthly" aria-pressed="false">Abbonamento Mensile</button>
+          </div>
+        </div>
 
-          <article class="bento-card bento-wide">
-            <div class="bento-top">
-              <span class="bento-num">04</span>
-              <span class="bento-tag">Upsell automatico in sede</span>
-            </div>
-            <h3>Formato TV Sala d’Attesa (16:9)</h3>
-            <p>
-              Incluso nel pacchetto Pro e Dominio: la versione orizzontale da mandare in loop sullo schermo in reception. Mentre il cliente aspetta 5 minuti, scopre gli altri servizi che offri e te li chiede da solo.
-            </p>
-            <div class="bento-hook">
-              <span class="mono-dim">RESA REALE:</span> Un solo trattamento extra venduto in sala d’attesa ripaga l’intero pacchetto da 10 video.
-            </div>
-          </article>
+        <div class="plans-grid" id="plans-grid"></div>
+
+        <div class="guarantee-strip">
+          <div>
+            <strong>Garanzia Prova 100% Scalabile:</strong>
+            <span>Provi 1 video a €50. Se ti piace e entro 14 giorni passi al Dominio (10 video a €400), scali interamente i €50 e versi solo €350 per gli altri 9.</span>
+          </div>
+          <span class="exclusivity-note">Esclusiva zona: max 2 studi/comune</span>
         </div>
       </div>
     </section>
 
-    <!-- LIGHT SECTION: 3-Step 48h Workflow -->
-    <section class="section-light section-soft">
+    <!-- ADS UGC LOCALI (SOLID MATTE BLACK BAND) -->
+    <section class="section-black" id="ads">
+      <div class="container ads-grid">
+        <div class="ads-copy">
+          <span class="eyebrow eyebrow-dark">NON SOLO ORGANICO &middot; CLIENTI IN AGENDA</span>
+          <h2>Vuoi anche richieste WhatsApp ogni settimana? Gestiamo noi le Ads UGC locali.</h2>
+          <p>
+            Un video organico sul profilo costruisce fiducia. Lo stesso video spinto su Instagram e Facebook solo alle persone nel raggio di 8–10 km dal tuo studio porta messaggi e prenotazioni già nella prima settimana.
+          </p>
+          <ul class="ads-points">
+            <li>Targeting chirurgico solo sul tuo comune e comuni limitrofi</li>
+            <li>Test di più hook sullo stesso servizio per abbattere il costo per contatto</li>
+            <li>Collegamento diretto al tuo WhatsApp o modulo di prenotazione</li>
+            <li>Report mensile chiaro: quanto hai speso e quante richieste sono arrivate</li>
+          </ul>
+        </div>
+
+        <div class="ads-cards">
+          <div class="ads-option">
+            <div class="ads-option-head">
+              <h3>Add-on Gestione Ads Locali</h3>
+              <span class="ads-price">+€250/mese</span>
+            </div>
+            <p>Aggiungilo a qualsiasi pacchetto video Vetrix: impostiamo e ottimizziamo le tue campagne Meta &amp; TikTok locali (budget pubblicitario a parte).</p>
+            <button type="button" class="btn btn-outline-dark btn-full" data-ads-action="addon">Aggiungi Gestione Ads (+€250/m)</button>
+          </div>
+
+          <div class="ads-option">
+            <div class="ads-option-head">
+              <h3>Chiavi in Mano “Clienti in Agenda”</h3>
+              <span class="ads-price">€550/mese</span>
+            </div>
+            <p>8 video UGC nuovi ogni mese + Gestione completa Ads Locali Meta/Instagram (risparmi €40/mese rispetto all’acquisto separato, zero vincoli).</p>
+            <button type="button" class="btn btn-white btn-full" data-ads-action="bundle">Blocca 8 Video + Ads — €550/m &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER CONFIGURATOR -->
+    <section class="section" id="ordina">
       <div class="container">
         <div class="sec-head">
           <div>
-            <span class="kicker-dark">ZERO PERDITE DI TEMPO</span>
-            <h2 class="h2-dark">Tre minuti tuoi.<br />Quarantotto ore nostre.</h2>
+            <span class="eyebrow eyebrow-signal">PARTI IN 60 SECONDI</span>
+            <h2>Configura il pacchetto e blocca lo slot nel tuo comune.</h2>
           </div>
-          <p class="sec-lead-dark">
-            Nessuna call commerciale infinita e nessuna attrezzatura da comprare.
+          <p class="sec-lead">
+            Nessun pagamento automatico: riceviamo il brief, confermiamo disponibilità di zona e partiamo subito con gli script da approvare.
           </p>
         </div>
 
-        <ol class="process-grid">
-          <li class="process-card">
-            <div class="process-num">01</div>
-            <span class="process-time">3 MINUTI</span>
-            <h3>Ci mandi nome, via e servizi</h3>
-            <p>Compili il modulo rapido qui sotto (o ci scrivi su WhatsApp) con i servizi su cui vuoi spingere e il tuo indirizzo esatto.</p>
-          </li>
-
-          <li class="process-card">
-            <div class="process-num">02</div>
-            <span class="process-time">ENTRO 24 ORE</span>
-            <h3>Scriviamo e produciamo tutto</h3>
-            <p>Prepariamo gli script su misura, curiamo volti, riprese, montaggio rapido, sottotitoli dinamici e grafica con i colori della tua attività.</p>
-          </li>
-
-          <li class="process-card">
-            <div class="process-num">03</div>
-            <span class="process-time">48 ORE</span>
-            <h3>Approvi e inizi a pubblicare</h3>
-            <p>Ricevi i file Full HD puliti senza watermark. Se vuoi ritoccare una frase o un orario è incluso. Carichi e raccogli richieste.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- DARK SECTION: High-Conversion Persuasive Packages (#pacchetti) -->
-    <section class="section-dark pricing-sec" id="pacchetti">
-      <div class="container">
-        <div class="pricing-header">
-          <div class="exclusivity-pill">
-            <span class="rec-dot rec-dot-pulse" aria-hidden="true"></span>
-            ESCLUSIVA DI ZONA &middot; MAX 2 STUDI DELLO STESSO SETTORE PER COMUNE
-          </div>
-          <h2 class="h2-light">Un solo cliente nuovo ripaga tutto il pacchetto.</h2>
-          <p class="pricing-sub">
-            Parti con 1 video di prova a <strong>€50</strong>: se ti convince e passi al Pacchetto Dominio entro 14 giorni, <strong>scaliamo tutti i €50</strong> (la prova diventa di fatto gratis).
-          </p>
-        </div>
-
-        <div class="plans-grid">
-          <!-- 1. PROVA -->
-          <article class="plan">
-            <div class="plan-top">
-              <span class="plan-eyebrow">Rischio Zero</span>
-              <h3>Prova</h3>
-              <p class="plan-copy">Tocca con mano la resa con il nome e la via del tuo studio. 100% scalabile sul pacchetto da 10.</p>
-            </div>
-            <div class="plan-price-box">
-              <div class="price-row">
-                <span class="price-old">€80</span>
-                <span class="price-now">€50</span>
-              </div>
-              <span class="price-meta">1 video completo &middot; €50 / video</span>
-            </div>
-            <ul class="plan-list">
-              <li>1 video verticale Full HD (30–45 sec)</li>
-              <li>Script persuasivo su misura con la tua via</li>
-              <li>Montaggio rapido + sottotitoli ad alta leggibilità</li>
-              <li>Schermata finale con contatti e invito prenotazione</li>
-              <li>1 revisione inclusa &middot; Consegna in 48 ore</li>
-              <li class="li-highlight">Crediti 100% (€50) se passi al Dominio entro 14gg</li>
-            </ul>
-            <button type="button" class="btn btn-dark-outline btn-full js-choose-plan" data-plan="prova">Inizia dalla prova — €50</button>
-          </article>
-
-          <!-- 2. START -->
-          <article class="plan">
-            <div class="plan-top">
-              <span class="plan-eyebrow">Vetrina Base</span>
-              <h3>Start &middot; 3 Video</h3>
-              <p class="plan-copy">I tre video fissati in alto sul profilo: chi sei, cosa fai meglio e come prenotare subito.</p>
-            </div>
-            <div class="plan-price-box">
-              <div class="price-row">
-                <span class="price-old">€150</span>
-                <span class="price-now">€139</span>
-              </div>
-              <span class="price-meta">3 video completi &middot; €46,30 / video</span>
-            </div>
-            <ul class="plan-list">
-              <li>3 video verticali Full HD (30–45 sec)</li>
-              <li>Trio collaudato: Studio + Servizio top + Promo</li>
-              <li>3 copertine fisse coordinate per il feed Instagram</li>
-              <li>Sottotitoli nei colori della tua insegna</li>
-              <li>1 revisione per video &middot; Consegna in 72 ore</li>
-            </ul>
-            <button type="button" class="btn btn-dark-outline btn-full js-choose-plan" data-plan="start">Scegli Start — €139</button>
-          </article>
-
-          <!-- 3. PRO (Strategic Decoy) -->
-          <article class="plan">
-            <div class="plan-top">
-              <span class="plan-eyebrow">1 Mese Social</span>
-              <h3>Pro &middot; 5 Video</h3>
-              <p class="plan-copy">Cinque uscite su misura per social e schermo in reception con loghi e foto del tuo locale.</p>
-            </div>
-            <div class="plan-price-box">
-              <div class="price-row">
-                <span class="price-now">€245</span>
-              </div>
-              <span class="price-meta">5 video completi &middot; €49 / video</span>
-            </div>
-            <ul class="plan-list">
-              <li>5 video Full HD (30–60 sec) con piano uscite</li>
-              <li>Doppio formato: 9:16 social + 16:9 TV sala d’attesa</li>
-              <li>5 copertine coordinate pronte da caricare</li>
-              <li>Integrazione logo e foto reali del locale</li>
-              <li>2 revisioni per video &middot; Consegna in 4 giorni</li>
-            </ul>
-            <button type="button" class="btn btn-dark-outline btn-full js-choose-plan" data-plan="pro">Scegli Pro — €245</button>
-          </article>
-
-          <!-- 4. DOMINIO (Flagship High-Conversion Anchor) -->
-          <article class="plan plan-dominant">
-            <div class="dominant-ribbon">SCELTO DAL 78% DEI CLIENTI &middot; RISPARMI €100</div>
-            <div class="plan-top">
-              <span class="plan-eyebrow plan-eyebrow-red">Massimo Ritorno</span>
-              <h3>Dominio &middot; 10 Video</h3>
-              <p class="plan-copy">Con soli <strong>€155 in più</strong> rispetto al Pro raddoppi i video e sblocchi <strong>€190 di bonus gratis</strong>.</p>
-            </div>
-            <div class="plan-price-box">
-              <div class="price-row">
-                <span class="price-old">€500</span>
-                <span class="price-now">€400</span>
-              </div>
-              <span class="price-meta price-meta-bright">10 video completi &middot; solo €40 / video</span>
-            </div>
-            <ul class="plan-list">
-              <li><strong>10 video Full HD</strong> (copri 2–3 mesi di Reels, TikTok e Google)</li>
-              <li class="li-bonus"><strong>BONUS 1:</strong> 3 video dalle tue vere Recensioni Google 5&#9733;</li>
-              <li class="li-bonus"><strong>BONUS 2:</strong> Doppio formato 16:9 TV sala d’attesa incluso</li>
-              <li class="li-bonus"><strong>BONUS 3:</strong> 10 copertine + caption pronte copia-incolla</li>
-              <li class="li-bonus"><strong>BONUS 4:</strong> Esclusiva prioritaria nel tuo comune</li>
-              <li>2 revisioni per video &middot; Consegna prioritaria 4 giorni</li>
-            </ul>
-            <button type="button" class="btn btn-red btn-full js-choose-plan" data-plan="dominio">Blocca Dominio — €400 &rarr;</button>
-          </article>
-        </div>
-
-        <!-- Guarantee + Recurring Retainer Banner -->
-        <div class="bottom-offers">
-          <div class="guarantee-box">
-            <span class="mono-green">GARANZIA UPGRADE 14 GIORNI</span>
-            <strong>Provi 1 video a €50 senza rischi: se ti piace, diventa gratis.</strong>
-            <p>Se entro 14 giorni dalla consegna passi al Pacchetto Dominio da 10 video (€400), scaliamo interamente i €50 e versi solo €350 per i 9 video restanti.</p>
-          </div>
-          <div class="retainer-box">
-            <span class="mono-red">FORMULA CONTINUITÀ</span>
-            <strong>8 video nuovi ogni mese a €340/mese (zero vincoli)</strong>
-            <p>Due Reels freschi a settimana su promozioni, aperture agenda e novità di stagione. Disdici con un messaggio quando vuoi.</p>
-            <button type="button" class="link-light js-choose-plan" data-plan="mensile">Configura formula mensile &rarr;</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- LIGHT SECTION: Fast Mobile-First Order Configurator (#ordina) -->
-    <section class="section-light" id="ordina">
-      <div class="container">
-        <div class="sec-head">
-          <div>
-            <span class="kicker-dark">BLOCCA IL TUO SLOT</span>
-            <h2 class="h2-dark">Richiedi il pacchetto in 60 secondi.</h2>
-          </div>
-          <p class="sec-lead-dark">
-            Nessun addebito automatico: riceviamo i tuoi dati, verifichiamo la disponibilità nel tuo comune e ti mandiamo subito gli script da approvare.
-          </p>
-        </div>
-
-        <div class="order-grid">
+        <div class="order-layout">
           <form class="order-form" id="order-form" novalidate>
             <fieldset class="f-group">
-              <legend class="f-label">1. Scegli il pacchetto</legend>
-              <div class="radio-grid" role="radiogroup" aria-label="Pacchetti Vetrix">
-                <label class="r-card">
-                  <input type="radio" name="plan" value="prova" />
-                  <span class="r-box"><strong>Prova</strong><small>1 video &middot; €50</small></span>
-                </label>
-                <label class="r-card">
-                  <input type="radio" name="plan" value="start" />
-                  <span class="r-box"><strong>Start</strong><small>3 video &middot; €139</small></span>
-                </label>
-                <label class="r-card">
-                  <input type="radio" name="plan" value="pro" />
-                  <span class="r-box"><strong>Pro</strong><small>5 video &middot; €245</small></span>
-                </label>
-                <label class="r-card">
-                  <input type="radio" name="plan" value="dominio" checked />
-                  <span class="r-box"><strong>Dominio</strong><small>10 video &middot; €400</small></span>
-                </label>
-                <label class="r-card">
-                  <input type="radio" name="plan" value="mensile" />
-                  <span class="r-box"><strong>Mensile</strong><small>8/mese &middot; €340</small></span>
-                </label>
+              <legend class="f-label">1. Formula e pacchetto</legend>
+              <div class="mode-tabs">
+                <button type="button" class="mode-tab is-active" data-omode="onetime">Una Tantum</button>
+                <button type="button" class="mode-tab" data-omode="monthly">Mensile</button>
               </div>
+              <div class="plan-radios" id="plan-radios"></div>
             </fieldset>
 
             <div class="f-row">
@@ -525,9 +277,9 @@
                 <label class="f-label" for="f-sector">Settore *</label>
                 <select class="f-input" id="f-sector">
                   <option value="Studio Dentistico">Studio Dentistico</option>
+                  <option value="Fisioterapia / Osteopatia">Fisioterapia / Osteopatia</option>
                   <option value="Centro Estetico / Benessere">Centro Estetico / Benessere</option>
                   <option value="Parrucchiere / Barber">Parrucchiere / Barber</option>
-                  <option value="Fisioterapia / Osteopatia">Fisioterapia / Osteopatia</option>
                   <option value="Studio Tatuaggi / Piercing">Studio Tatuaggi / Piercing</option>
                   <option value="Altra attività locale">Altra attività locale</option>
                 </select>
@@ -547,60 +299,44 @@
 
             <div class="f-group">
               <label class="f-label" for="f-notes">4. Servizi o offerte su cui vuoi puntare</label>
-              <textarea class="f-input f-area" id="f-notes" rows="3" placeholder="Es. Prima visita, allineatori trasparenti, igiene orale, orari lun-sab, prenotazione WhatsApp..."></textarea>
+              <textarea class="f-input f-area" id="f-notes" rows="3"></textarea>
             </div>
 
             <fieldset class="f-group">
-              <legend class="f-label">5. Extra facoltativi</legend>
-              <div class="addon-stack">
-                <label class="addon-item">
-                  <input type="checkbox" id="opt-express" />
-                  <span class="addon-copy">
-                    <strong>Consegna Express 24 ore</strong>
-                    <small>Passi in cima alla coda e ricevi i primi video già domani.</small>
-                  </span>
-                  <span class="addon-tag">+€20</span>
+              <legend class="f-label">5. Opzioni aggiuntive</legend>
+              <div class="addons">
+                <label class="addon">
+                  <input type="checkbox" id="opt-ads" />
+                  <span><strong>Gestione Ads UGC Locali (Meta &amp; TikTok)</strong><small>Campagne geolocalizzate 8–10 km intorno al tuo studio per richieste WhatsApp.</small></span>
+                  <span class="addon-val">+€250/m</span>
                 </label>
 
-                <label class="addon-item">
+                <label class="addon">
+                  <input type="checkbox" id="opt-express" />
+                  <span><strong>Consegna Express 24 ore</strong><small>Passi in cima alla coda e ricevi i primi video già domani.</small></span>
+                  <span class="addon-val">+€20</span>
+                </label>
+
+                <label class="addon">
                   <input type="checkbox" id="opt-tv" />
-                  <span class="addon-copy">
-                    <strong>Versione orizzontale 16:9 (Sito &amp; TV sala d’attesa)</strong>
-                    <small id="opt-tv-note">Incluso gratis nei pacchetti Pro, Dominio e Mensile.</small>
-                  </span>
-                  <span class="addon-tag" id="opt-tv-price">Incluso</span>
+                  <span><strong>Versione orizzontale 16:9 (Sito &amp; TV sala d’attesa)</strong><small id="opt-tv-note">Incluso gratis su Pro, Dominio e Mensile da 8+ video.</small></span>
+                  <span class="addon-val" id="opt-tv-price">Incluso</span>
                 </label>
               </div>
             </fieldset>
           </form>
 
-          <!-- Sticky Obsidian Summary -->
           <aside class="summary" aria-live="polite">
-            <span class="summary-kicker">RIEPILOGO ORDINE</span>
+            <span class="eyebrow eyebrow-dark">RIEPILOGO ORDINE</span>
             <h3 id="sum-title">Dominio &middot; 10 Video</h3>
-            <p class="summary-sub" id="sum-sub">10 video Full HD &middot; €40 / video</p>
+            <p class="sum-sub" id="sum-sub">10 video Full HD &middot; solo €40 / video</p>
 
-            <dl class="sum-rows">
-              <div class="sum-row">
-                <dt>Pacchetto base</dt>
-                <dd id="sum-base">€400</dd>
-              </div>
-              <div class="sum-row" id="sum-express-row" hidden>
-                <dt>Consegna Express 24h</dt>
-                <dd>+€20</dd>
-              </div>
-              <div class="sum-row" id="sum-tv-row" hidden>
-                <dt>Formato extra 16:9</dt>
-                <dd>+€15</dd>
-              </div>
-              <div class="sum-row sum-row-green" id="sum-save-row">
-                <dt>Risparmio vs listino</dt>
-                <dd id="sum-save">-€100</dd>
-              </div>
-              <div class="sum-row sum-row-green" id="sum-bonus-row">
-                <dt>Bonus inclusi (Recensioni + 16:9 + Cover)</dt>
-                <dd>Gratis</dd>
-              </div>
+            <dl class="sum-list">
+              <div class="sum-row"><dt>Pacchetto base</dt><dd id="sum-base">€400</dd></div>
+              <div class="sum-row" id="sum-ads-row" hidden><dt>Gestione Ads Locali</dt><dd id="sum-ads-val">+€250/mese</dd></div>
+              <div class="sum-row" id="sum-exp-row" hidden><dt>Consegna Express 24h</dt><dd>+€20</dd></div>
+              <div class="sum-row" id="sum-tv-row" hidden><dt>Formato extra 16:9</dt><dd>+€15</dd></div>
+              <div class="sum-row sum-green" id="sum-save-row"><dt>Risparmio vs listino</dt><dd id="sum-save">-€100</dd></div>
             </dl>
 
             <div class="sum-total">
@@ -611,95 +347,80 @@
               <strong id="sum-total">€400</strong>
             </div>
 
-            <div class="sum-actions">
-              <button type="button" class="btn btn-red btn-full" id="btn-email">Invia richiesta via Email &rarr;</button>
-              <button type="button" class="btn btn-dark-outline btn-full" id="btn-copy">Copia riepilogo per WhatsApp / IG</button>
-              <a href="#" class="btn btn-green btn-full" id="btn-stripe" hidden target="_blank" rel="noopener noreferrer">Paga subito con carta</a>
+            <div class="sum-btns">
+              <button type="button" class="btn btn-white btn-full" id="btn-email">Invia richiesta via Email &rarr;</button>
+              <button type="button" class="btn btn-outline-dark btn-full" id="btn-copy">Copia riepilogo per WhatsApp / IG</button>
+              <a href="#" class="btn btn-white btn-full" id="btn-stripe" hidden target="_blank" rel="noopener noreferrer">Paga ora con carta</a>
             </div>
-
-            <p class="sum-note">
-              Per i pacchetti da 5 e 10 video puoi pagare anche 50% all’avvio e 50% alla consegna finale.
-            </p>
+            <p class="sum-foot">Sui pacchetti da 5 e 10 video puoi pagare 50% all’avvio e 50% alla consegna.</p>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- DARK SECTION: Crisp Anti-Objection FAQ -->
-    <section class="section-dark" id="faq">
-      <div class="container faq-grid">
-        <div class="faq-left">
-          <span class="kicker-light">DOMANDE FREQUENTI</span>
-          <h2 class="h2-light">Tutto chiaro prima di iniziare.</h2>
-          <p class="sec-lead-light">
-            Hai più sedi o una richiesta su misura? Scrivici direttamente e ti rispondiamo in giornata.
-          </p>
+    <!-- FAQ -->
+    <section class="section section-paper" id="faq">
+      <div class="container faq-layout">
+        <div>
+          <span class="eyebrow">DOMANDE FREQUENTI</span>
+          <h2>Risposte nette, zero giri di parole.</h2>
         </div>
 
-        <div class="faq-stack">
-          <details class="faq-card" open>
-            <summary>Come realizzate i video senza venire a girare nel mio studio?</summary>
-            <div class="faq-ans">
-              <p>Gestiamo tutta la produzione da remoto nei nostri studi creativi: scriviamo gli script sui tuoi servizi reali, produciamo i video con i nostri volti espressivi e montiamo grafica, via esatta, logo, eventuali foto del tuo locale e sottotitoli ad alto impatto. Tu non devi fermare il lavoro né comparire davanti alla camera.</p>
-            </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Come producete i video senza venire nel mio studio?</summary>
+            <div class="faq-body"><p>Gestiamo tutto nei nostri studi creativi da remoto: scriviamo testi persuasivi sulla tua attività reale, realizziamo i video con i nostri volti espressivi e montiamo la tua via, il logo, eventuali foto del locale e sottotitoli ad alta leggibilità. Tu non perdi un minuto e non devi comparire in camera.</p></div>
           </details>
-
-          <details class="faq-card">
-            <summary>Posso approvare i testi e chiedere modifiche?</summary>
-            <div class="faq-ans">
-              <p>Sempre. Prima di chiudere i video ti mostriamo gli script così controlli nomi dei trattamenti, orari e indirizzo. Dopo la consegna hai comunque 1 revisione inclusa sul pacchetto Prova/Start e 2 revisioni per video su Pro e Dominio.</p>
-            </div>
+          <details class="faq-item">
+            <summary>Posso vedere e approvare gli script prima?</summary>
+            <div class="faq-body"><p>Sì, sempre. Prima di finalizzare i video ti mandiamo i testi così verifichi nomi dei trattamenti, orari e indirizzo. In più ogni pacchetto include 1 o 2 revisioni per video.</p></div>
           </details>
-
-          <details class="faq-card">
-            <summary>Dove posso pubblicare i video? Sono adatti a Instagram e TikTok?</summary>
-            <div class="faq-ans">
-              <p>Sì: ricevi file MP4 Full HD 1080p senza alcun watermark, già ottimizzati per Instagram Reels, TikTok, YouTube Shorts, scheda Google Business (Google Maps), stato WhatsApp e campagne sponsorizzate locali. Su Pro e Dominio ricevi anche la versione 16:9 per il sito web e lo schermo in sala d’attesa.</p>
-            </div>
+          <details class="faq-item">
+            <summary>Dove posso usare i video consegnati?</summary>
+            <div class="faq-body"><p>Ovunque senza alcun watermark: Instagram Reels, TikTok, Facebook, YouTube Shorts, Google Business Profile (Google Maps), stato WhatsApp, sito web, schermi in sala d’attesa e campagne sponsorizzate locali.</p></div>
           </details>
-
-          <details class="faq-card">
-            <summary>Come funziona la garanzia “Prova €50 → 100% scalabile”?</summary>
-            <div class="faq-ans">
-              <p>Ordini 1 video Prova a €50 per valutare la resa reale con il nome e la via del tuo studio. Se ti piace e entro 14 giorni passi al Pacchetto Dominio da 10 video (€400), i €50 vengono scalati interamente e versi solo €350 per gli altri 9 video.</p>
-            </div>
+          <details class="faq-item">
+            <summary>Come funziona la Gestione Ads UGC Locali?</summary>
+            <div class="faq-body"><p>Impostiamo le campagne Meta (Instagram/Facebook) o TikTok geolocalizzate solo nel raggio di 8–10 km dal tuo studio, usando i video prodotti da Vetrix e portando i contatti dritti su WhatsApp o sul tuo modulo prenotazioni. Il budget pubblicitario verso Meta resta separato e lo decidi tu (di solito da €8–€15 al giorno).</p></div>
           </details>
-
-          <details class="faq-card">
-            <summary>Cosa significa “esclusiva di zona”?</summary>
-            <div class="faq-ans">
-              <p>Nel Pacchetto Dominio e nella Formula Continuità lavoriamo con al massimo 2 attività dello stesso settore nello stesso comune: in questo modo non creiamo mai contenuti gemelli per tutti i tuoi diretti concorrenti della stessa zona.</p>
-            </div>
+          <details class="faq-item">
+            <summary>Come funziona la garanzia Prova €50 → 100% scalabile?</summary>
+            <div class="faq-body"><p>Parti con 1 video Prova a €50. Se entro 14 giorni dalla consegna scegli il Pacchetto Dominio da 10 video (€400), i €50 vengono scalati interamente e versi solo €350 per gli altri 9 video.</p></div>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">
-            <img src="assets/vetrix-logo.jpg" alt="Logo Vetrix" class="footer-logo" width="40" height="40" />
-            <div>
-              <span class="brand-name">VETRIX</span>
-              <span class="footer-tagline">Produzione Video per Attività Locali</span>
-            </div>
+          <div class="footer-mark">
+            <img src="assets/vetrix-logo.jpg" alt="Vetrix" width="38" height="38" />
+            <span class="brand-word" style="color:#fff;">VETRIX</span>
           </div>
-          <p class="footer-desc">
-            Video brevi ad alta conversione per studi dentistici, centri estetici, saloni, barber, fisioterapisti e tatuatori in tutta Italia.
-          </p>
+          <p class="footer-desc">Produzione video verticali e campagne Ads locali per chi lavora con le persone e con il corpo.</p>
         </div>
 
         <div class="footer-col">
-          <h4>Sezioni</h4>
+          <h4>Settori</h4>
           <ul>
-            <li><a href="#showreel">Showreel</a></li>
+            <li><a href="dentisti/">Dentisti</a></li>
+            <li><a href="fisioterapisti/">Fisioterapisti</a></li>
+            <li><a href="estetica/">Centri Estetici</a></li>
+            <li><a href="saloni/">Parrucchieri &amp; Barber</a></li>
+            <li><a href="tatuatori/">Tatuatori</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sito</h4>
+          <ul>
+            <li><a href="#esempi">Esempi</a></li>
             <li><a href="#confronto">Confronto</a></li>
-            <li><a href="#formati">Formati</a></li>
             <li><a href="#pacchetti">Pacchetti</a></li>
+            <li><a href="#ads">Ads UGC Locali</a></li>
             <li><a href="#ordina">Ordina ora</a></li>
           </ul>
         </div>
@@ -707,85 +428,59 @@
         <div class="footer-col">
           <h4>Contatti</h4>
           <ul>
-            <li><a href="mailto:ciao@vetrix.it" class="js-email-link">ciao@vetrix.it</a></li>
+            <li><a href="mailto:ciao@vetrix.it" class="js-email">ciao@vetrix.it</a></li>
             <li id="footer-ig-row" hidden><a href="#" id="footer-ig-link" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li id="footer-wa-row" hidden><a href="#" id="footer-wa-link" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-            <li>Operativi su tutta Italia &middot; Consegna 48h</li>
+            <li>Tutta Italia &middot; Consegna 48h</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="year">2026</span> VETRIX. Tutti i diritti riservati.</span>
-        <span id="legal-line">VETRIX Studio &middot; Produzione video verticali.</span>
+        <span>&copy; <span id="year">2026</span> VETRIX.</span>
+        <span id="legal-line">VETRIX Studio &middot; Produzione video verticali e Ads locali.</span>
       </div>
     </div>
   </footer>
 
-  <!-- Sticky Mobile Bottom Conversion Bar -->
-  <div class="mobile-sticky" id="mobile-sticky">
-    <div class="mobile-sticky-text">
-      <strong>Prova 1 video a €50</strong>
-      <span>100% scalabile sul pacchetto da 10</span>
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bar" id="mobile-bar">
+    <div>
+      <strong>Prova €50 &middot; 3 video €129</strong>
+      <span>Consegna 48h &middot; Zero riprese in sede</span>
     </div>
-    <a href="#pacchetti" class="btn btn-red btn-sm">Scegli &rarr;</a>
+    <a href="#pacchetti" class="btn btn-black btn-sm">Pacchetti &rarr;</a>
   </div>
 
-  <!-- Fullscreen Interactive TikTok/Reels Cinema Preview Modal -->
-  <div class="reel-modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Anteprima video verticale" hidden>
-    <div class="reel-modal-backdrop" id="modal-backdrop"></div>
-    <div class="reel-player">
-      <div class="player-media">
-        <img id="player-img" src="assets/preview-dentista.jpg" alt="" class="player-photo" />
-        <video id="player-video" class="player-video" playsinline muted loop hidden></video>
-        <div class="player-scrim" aria-hidden="true"></div>
-
-        <!-- Top Progress Bars (Stories/Reels style) -->
-        <div class="player-bars" id="player-bars" aria-hidden="true">
-          <span><i></i></span>
-          <span><i></i></span>
-          <span><i></i></span>
+  <!-- Fullscreen Reel Modal -->
+  <div class="modal" id="reel-modal" role="dialog" aria-modal="true" aria-label="Anteprima video" hidden>
+    <div class="modal-bg" id="modal-bg"></div>
+    <div class="player">
+      <img id="player-img" src="assets/preview-dentista.jpg" alt="" class="player-img" />
+      <video id="player-video" class="player-video" playsinline muted loop hidden></video>
+      <div class="player-scrim" aria-hidden="true"></div>
+      <div class="player-bars" id="player-bars" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span></div>
+      <div class="player-top">
+        <span class="player-loc" id="player-loc"></span>
+        <button type="button" class="player-x" id="player-close" aria-label="Chiudi">&times;</button>
+      </div>
+      <div class="player-bottom">
+        <div class="player-meta">
+          <span id="player-sector"></span>
+          <span id="player-tc"></span>
         </div>
-
-        <div class="player-top">
-          <div class="player-badge">
-            <span class="rec-dot rec-dot-pulse"></span>
-            <span id="player-loc">VIA FRATELLI RECCHI 7 &middot; COMO</span>
-          </div>
-          <button type="button" class="player-close" id="player-close" aria-label="Chiudi anteprima">&times;</button>
+        <p class="player-caption" id="player-caption"></p>
+        <div class="player-nav">
+          <button type="button" class="p-btn" id="player-prev" aria-label="Precedente">&larr;</button>
+          <button type="button" class="p-btn" id="player-toggle">Pausa</button>
+          <button type="button" class="p-btn" id="player-next" aria-label="Successivo">&rarr;</button>
         </div>
-
-        <div class="player-bottom">
-          <div class="player-sector-row">
-            <span class="player-chip" id="player-sector">Studio Dentistico</span>
-            <span class="player-tc" id="player-tc">00:04 / 00:36</span>
-          </div>
-
-          <div class="player-waveform" id="player-wave" aria-hidden="true">
-            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-          </div>
-
-          <p class="player-caption" id="player-caption">
-            “Cerchi uno studio dentistico trasparente a Como? Siamo in Via Fratelli Recchi 7.”
-          </p>
-
-          <div class="player-controls">
-            <button type="button" class="p-ctrl" id="player-prev" aria-label="Video precedente">&larr;</button>
-            <button type="button" class="p-ctrl p-ctrl-main" id="player-toggle">Pausa</button>
-            <button type="button" class="p-ctrl" id="player-next" aria-label="Video successivo">&rarr;</button>
-          </div>
-
-          <button type="button" class="btn btn-red btn-full player-cta" id="player-order-btn">
-            Voglio un video così per il mio studio &rarr;
-          </button>
-        </div>
+        <button type="button" class="btn btn-white btn-full" id="player-cta">Voglio un video così &rarr;</button>
       </div>
     </div>
   </div>
 
-  <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
   <script src="app.js"></script>
 </body>
 </html>
