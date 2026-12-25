@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vetrina Studio — Video brevi per studi e attività locali in Italia</title>
+  <meta name="description" content="Video verticali e orizzontali con presentatori digitali in italiano naturale per dentisti, fisioterapisti, parrucchieri, tatuatori e centri benessere. Da €50, consegna in 48 ore." />
+  <meta property="og:title" content="Vetrina Studio — Video brevi per studi e attività locali" />
+  <meta property="og:description" content="Fatti trovare vivo su Instagram, Google Maps e WhatsApp. Video pronti in 48 ore a partire da €50, pacchetto completo 10 video a €400." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23161513'/%3E%3Ctext x='14' y='47' font-family='Georgia,serif' font-size='40' fill='%23F6F2EA'%3EV%3C/text%3E%3Ccircle cx='47' cy='43' r='4.5' fill='%23B84A27'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Vetrina Studio Home">
+        <span class="brand-wordmark">Vetrina<span class="brand-dot">.</span></span>
+        <span class="brand-tag">Studio Video</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="#settori">Settori</a>
+        <a href="#come-funziona">Metodo</a>
+        <a href="#pacchetti">Pacchetti</a>
+        <a href="#domande">Domande</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#ordina" class="btn btn-dark btn-sm">Ordina un video</a>
+        <button class="menu-toggle" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#settori" class="mobile-link">Settori</a>
+        <a href="#come-funziona" class="mobile-link">Metodo</a>
+        <a href="#pacchetti" class="mobile-link">Pacchetti &amp; Prezzi</a>
+        <a href="#domande" class="mobile-link">Domande frequenti</a>
+        <a href="#ordina" class="btn btn-dark btn-full">Configura il tuo pacchetto</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-mark" aria-hidden="true"></span>
+            Produzione video per attività locali in Italia
+          </p>
+
+          <h1 class="hero-title">
+            Chi cerca il tuo studio decide <em>nei primi trenta secondi.</em>
+          </h1>
+
+          <p class="hero-lead">
+            Realizziamo video brevi con presentatori digitali in italiano naturale per dentisti, fisioterapisti, parrucchieri, tatuatori e centri del benessere. Ci mandi indirizzo e servizi: in 48 ore ricevi i file pronti per Instagram, Google Maps, TikTok e WhatsApp — senza fermare la giornata per girare.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#pacchetti" class="btn btn-accent">Vedi pacchetti da €50</a>
+            <a href="#ordina" class="btn btn-ghost">Richiedi il primo video</a>
+          </div>
+
+          <dl class="hero-facts" aria-label="Dati essenziali del servizio">
+            <div class="fact-item">
+              <dt>Consegna media</dt>
+              <dd>48 ore</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Video singolo</dt>
+              <dd>€50 chiavi in mano</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Riprese in sede</dt>
+              <dd>Nessuna richiesta</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Editorial Reel Preview -->
+        <div class="hero-showcase" aria-label="Anteprima interattiva dei formati video per settore">
+          <div class="showcase-tabs" role="tablist" aria-label="Scegli un settore di esempio">
+            <button class="sector-tab is-active" role="tab" aria-selected="true" data-sector="dentista" type="button">
+              <span class="tab-num">01</span> Dentista
+            </button>
+            <button class="sector-tab" role="tab" aria-selected="false" data-sector="fisioterapia" type="button">
+              <span class="tab-num">02</span> Fisioterapia
+            </button>
+            <button class="sector-tab" role="tab" aria-selected="false" data-sector="parrucchiere" type="button">
+              <span class="tab-num">03</span> Salone
+            </button>
+            <button class="sector-tab" role="tab" aria-selected="false" data-sector="tatuatore" type="button">
+              <span class="tab-num">04</span> Tatuaggi
+            </button>
+          </div>
+
+          <div class="reel-stage">
+            <div class="reel-frame">
+              <img id="reel-image" src="assets/preview-dentista.jpg" alt="Anteprima video verticale per studio dentistico con due presentatrici" class="reel-photo" />
+              <div class="reel-scrim" aria-hidden="true"></div>
+
+              <div class="reel-top">
+                <span class="reel-location" id="reel-location">VIA CAVOUR 7 · MILANO</span>
+                <span class="reel-timecode" id="reel-timecode">00:00 / 00:38</span>
+              </div>
+
+              <div class="reel-bottom">
+                <p class="reel-speaker" id="reel-speaker">Coppia di presentatrici · Tono accogliente</p>
+                <blockquote class="reel-caption" id="reel-caption">
+                  “Cerchi uno studio dentistico trasparente in centro? Siamo in Via Cavour 7, a due passi dalla metro.”
+                </blockquote>
+                <div class="reel-progress" aria-hidden="true">
+                  <div class="reel-progress-bar" id="reel-progress-bar"></div>
+                </div>
+                <div class="reel-controls">
+                  <button type="button" class="reel-play-btn" id="reel-play-btn" aria-label="Avvia o metti in pausa l'anteprima script">
+                    <span class="play-indicator" id="play-indicator"></span>
+                    <span id="reel-play-label">Scorri script</span>
+                  </button>
+                  <button type="button" class="reel-next-btn" id="reel-next-btn">Battuta successiva &rarr;</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="reel-meta">
+              <div>
+                <span class="meta-label">Esempio formato</span>
+                <strong id="reel-format">Reel 9:16 + Google Maps · 2 presentatrici</strong>
+              </div>
+              <a href="#ordina" class="meta-link" id="reel-order-link">Ordina simile &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Manifesto Band -->
+    <section class="manifesto-band">
+      <div class="container">
+        <div class="manifesto-header">
+          <p class="eyebrow">Il punto vero</p>
+          <h2>Un'attività curata non dovrebbe avere un profilo fermo al 2023.</h2>
+        </div>
+
+        <div class="manifesto-grid">
+          <article class="manifesto-col">
+            <span class="col-index">01</span>
+            <h3>Lavori con le persone, non dietro a un cavalletto.</h3>
+            <p>
+              Tra un appuntamento, la gestione dello studio e i clienti in sala, trovare due ore per scrivere un testo, mettere le luci e registrare dieci volte la stessa frase è impossibile. Per questo molti studi restano con tre foto sfocate su Google.
+            </p>
+          </article>
+
+          <article class="manifesto-col">
+            <span class="col-index">02</span>
+            <h3>La fiducia nasce dal volto e dalla chiarezza.</h3>
+            <p>
+              Chi deve scegliere un dentista, un osteopata o un tatuatore confronta tre profili in un minuto. Un video breve e pulito che dice chiaramente dove sei, cosa fai e come prenotare ti stacca subito dalla concorrenza di zona.
+            </p>
+          </article>
+
+          <article class="manifesto-col">
+            <span class="col-index">03</span>
+            <h3>Budget da piccola impresa, resa da studio vero.</h3>
+            <p>
+              Una troupe in sede costa facilmente oltre €1.200 a giornata. Con il nostro formato digitale ottieni dieci video completi, sottotitolati e coerenti con la tua insegna a €400 — pronti in pochi giorni e senza spostare una sedia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sectors Section -->
+    <section class="section" id="settori">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">A chi ci rivolgiamo</p>
+            <h2>Pensato per chi lavora con il corpo, la cura e la mano.</h2>
+          </div>
+          <p class="section-intro">
+            Ogni mestiere ha il suo linguaggio. Non usiamo frasi fatte: scriviamo testi asciutti, credibili e calibrati sul cliente reale della tua città.
+          </p>
+        </div>
+
+        <div class="sectors-grid">
+          <article class="sector-card">
+            <div class="sector-card-top">
+              <span class="sector-code">S—01</span>
+              <span class="sector-pill">Sanitario &amp; Cura</span>
+            </div>
+            <h3>Studi Dentistici &amp; Odontoiatria</h3>
+            <p>
+              Video rassicuranti e puliti che mettono a proprio agio chi rimanda la visita da mesi. Presentazione dello studio, via precisa, orari e prenotazione rapida.
+            </p>
+            <ul class="sector-ideas">
+              <li>Video “Dove siamo” (es. Via Cavour 7, parcheggio, metro)</li>
+              <li>Prima visita &amp; igiene orale spiegata semplice</li>
+              <li>Allineatori, sbiancamento e domande frequenti</li>
+            </ul>
+            <button type="button" class="text-link choose-sector-btn" data-select-sector="Dentista">Configura per studio dentistico &rarr;</button>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-top">
+              <span class="sector-code">S—02</span>
+              <span class="sector-pill">Movimento &amp; Recupero</span>
+            </div>
+            <h3>Fisioterapisti, Osteopati &amp; Terapisti</h3>
+            <p>
+              Spieghiamo quando serve una valutazione e come funziona il tuo percorso, evitando il politichese medico e parlando ai dolori concreti di chi guarda.
+            </p>
+            <ul class="sector-ideas">
+              <li>Mal di schiena da ufficio, cervicale e postura</li>
+              <li>Recupero post-infortunio per sportivi di zona</li>
+              <li>Video orizzontale 16:9 per lo schermo in sala d'attesa</li>
+            </ul>
+            <button type="button" class="text-link choose-sector-btn" data-select-sector="Fisioterapista / Osteopata">Configura per studio terapico &rarr;</button>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-top">
+              <span class="sector-code">S—03</span>
+              <span class="sector-pill">Immagine &amp; Stile</span>
+            </div>
+            <h3>Parrucchieri, Barber &amp; Hair Spa</h3>
+            <p>
+              Perfetti per riempire i buchi infrasettimanali, lanciare trattamenti stagionali o presentare il salone ai nuovi residenti del quartiere.
+            </p>
+            <ul class="sector-ideas">
+              <li>Presentazione salone con coppia di presentatrici</li>
+              <li>Promo taglio/colore martedì–giovedì o gift card</li>
+              <li>Trattamenti ricostruzione, balayage e consulenza</li>
+            </ul>
+            <button type="button" class="text-link choose-sector-btn" data-select-sector="Parrucchiere / Barber">Configura per salone &rarr;</button>
+          </article>
+
+          <article class="sector-card">
+            <div class="sector-card-top">
+              <span class="sector-code">S—04</span>
+              <span class="sector-pill">Atelier &amp; Estetica</span>
+            </div>
+            <h3>Tatuatori, Piercing &amp; Centri Estetici</h3>
+            <p>
+              Comunicazione essenziale e curata per annunciare l'apertura delle prenotazioni mensili, standard d'igiene, consulenze e trattamenti viso/corpo.
+            </p>
+            <ul class="sector-ideas">
+              <li>Apertura agenda del mese e modalità di prenotazione</li>
+              <li>Standard di sicurezza, consulenza e cura post-seduta</li>
+              <li>Pacchetti estetica, laser, massaggi e percorsi stagionali</li>
+            </ul>
+            <button type="button" class="text-link choose-sector-btn" data-select-sector="Tatuatore / Piercing">Configura per studio o centro &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-bordered" id="come-funziona">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Il metodo</p>
+            <h2>Tre passaggi. Nessuna riunione inutile.</h2>
+          </div>
+          <p class="section-intro">
+            Abbiamo tolto tutto ciò che rallenta una produzione classica. Tu ci dai le informazioni essenziali, al resto pensiamo noi.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <div class="step-num">01</div>
+            <div class="step-meta">3 minuti · Da te</div>
+            <h3>Ci invii i dati dello studio</h3>
+            <p>
+              Nome dell'attività, via esatta, servizi su cui vuoi puntare, tono di voce ed eventualmente logo o foto del locale. Basta il modulo in fondo o un vocale su WhatsApp.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-num">02</div>
+            <div class="step-meta">Entro 24 ore · Da noi</div>
+            <h3>Scriviamo gli script e montiamo</h3>
+            <p>
+              Prepariamo i testi in italiano scorrevole, selezioniamo uno o due presentatori coerenti con il tuo pubblico, aggiungiamo sottotitoli ad alta leggibilità, indirizzo e invito alla prenotazione.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-num">03</div>
+            <div class="step-meta">48 ore · Pronto online</div>
+            <h3>Approvi e ricevi i file in Full HD</h3>
+            <p>
+              Ti mandiamo l'anteprima. Se vuoi cambiare una parola o un orario lo sistemiamo subito (revisione inclusa). Poi ricevi i file puliti pronti per Reels, TikTok, Google Maps e WhatsApp.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing / Packages -->
+    <section class="section pricing-section" id="pacchetti">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Pacchetti costruiti sul ritorno</p>
+            <h2>Un videomaker costa €1.200 a giornata. Qui parti da €50.</h2>
+          </div>
+          <p class="section-intro">
+            Provi 1 video senza rischi: se entro 14 giorni passi al Pacchetto Completo (10 video), <strong>scaliamo il 100% dei €50</strong> — il primo video ti esce praticamente gratis.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Singolo -->
+          <article class="plan-card">
+            <div class="plan-head">
+              <span class="plan-tag">Prova senza rischi</span>
+              <h3>Singolo</h3>
+              <p class="plan-desc">Testi la resa con il nome e la via del tuo studio. 100% scalabile sul pacchetto da 10.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount">€50</span>
+              <span class="price-unit">1 video · €50 / video (invece di €70)</span>
+            </div>
+            <ul class="plan-features">
+              <li>1 video fino a 45 secondi in Full HD 1080p</li>
+              <li>Script su misura con la tua via e i tuoi servizi</li>
+              <li>1 o 2 presentatori digitali in italiano naturale</li>
+              <li>Formato verticale 9:16 (Reels, TikTok, Google Maps)</li>
+              <li>Sottotitoli curati + schermata finale contatti</li>
+              <li><strong>Crediti 100%</strong> se passi al Completo entro 14gg</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full select-plan-btn" data-plan="singolo">Inizia con la prova — €50</button>
+          </article>
+
+          <!-- Tier 2: Lancio -->
+          <article class="plan-card">
+            <div class="plan-head">
+              <span class="plan-tag">Vetrina immediata</span>
+              <h3>Lancio · 3 Video</h3>
+              <p class="plan-desc">I tre video fissati in alto sul profilo: dove siete, cosa fate e come prenotare.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount">€139</span>
+              <span class="price-unit">3 video · €46,30 / video</span>
+            </div>
+            <ul class="plan-features">
+              <li>3 video da 30–45 secondi in Full HD 1080p</li>
+              <li>Trio collaudato: Presentazione + Servizio + Offerta</li>
+              <li>Scelta di 1 o 2 presentatori coordinati</li>
+              <li>Formato 9:16 + 3 copertine fisse per il feed</li>
+              <li>Sottotitoli nei colori della tua insegna</li>
+              <li>1 revisione per video · Consegna in 72 ore</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full select-plan-btn" data-plan="lancio">Scegli Lancio — €139</button>
+          </article>
+
+          <!-- Tier 3: Crescita (Decoy tier) -->
+          <article class="plan-card">
+            <div class="plan-head">
+              <span class="plan-tag">1 mese di copertura</span>
+              <h3>Crescita · 5 Video</h3>
+              <p class="plan-desc">Cinque uscite su misura per social e sala d'attesa, con loghi e foto del locale.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount">€245</span>
+              <span class="price-unit">5 video · €49 / video</span>
+            </div>
+            <ul class="plan-features">
+              <li>5 video da 30–60 secondi con mini piano uscite</li>
+              <li>Doppio formato: 9:16 social + 16:9 sito/TV</li>
+              <li>Integrazione logo e foto reali del tuo studio</li>
+              <li>5 copertine coordinate per Instagram</li>
+              <li>Musica licenziata e sottotitoli brandizzati</li>
+              <li>2 revisioni per video · Consegna in 4 giorni</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full select-plan-btn" data-plan="crescita">Scegli Crescita — €245</button>
+          </article>
+
+          <!-- Tier 4: Pacchetto Completo (Featured - obvious best value) -->
+          <article class="plan-card plan-card-featured">
+            <div class="plan-head">
+              <span class="plan-tag plan-tag-featured">Scelto dall'80% degli studi · Risparmi €100</span>
+              <h3>Pacchetto Completo</h3>
+              <p class="plan-desc">Con €155 in più rispetto a 5 video raddoppi i contenuti e sblocchi tutti i bonus inclusi.</p>
+            </div>
+            <div class="plan-price">
+              <span class="price-amount">€400</span>
+              <span class="price-unit">10 video · solo €40 / video (+€120 di bonus gratis)</span>
+            </div>
+            <ul class="plan-features">
+              <li>10 video completi da 30–60 secondi (copri 3 mesi)</li>
+              <li>Mix strategico: presentazione, FAQ, servizi e promo</li>
+              <li><strong>Bonus:</strong> coppia di presentatori in dialogo inclusa</li>
+              <li><strong>Bonus:</strong> doppio formato 9:16 + 16:9 TV sala d'attesa</li>
+              <li><strong>Bonus:</strong> 10 copertine + caption pronte da pubblicare</li>
+              <li>2 revisioni per video · Priorità di consegna 4–5gg</li>
+            </ul>
+            <button type="button" class="btn btn-accent btn-full select-plan-btn" data-plan="completo">Blocca il Completo — €400</button>
+          </article>
+        </div>
+
+        <!-- Secondary Offer Strip -->
+        <div class="offer-strip">
+          <div class="offer-strip-item">
+            <span class="offer-badge">Zero Rischio · 100% Scalabile</span>
+            <div>
+              <strong>Provi 1 video a €50: se ti convince, lo scali intero sul Completo.</strong>
+              <p>Entro 14 giorni dalla consegna puoi passare ai 10 video versando solo €350 per i 9 video restanti. Paghi a colpo sicuro solo dopo aver visto la resa reale con la tua via.</p>
+            </div>
+          </div>
+          <div class="offer-strip-divider" aria-hidden="true"></div>
+          <div class="offer-strip-item">
+            <span class="offer-badge">Slot Limitati · Consegna 48h</span>
+            <div>
+              <strong>Formula Mensile — 8 video/mese a €340 (max 6 studi attivi)</strong>
+              <p>Due video freschi ogni settimana su offerte stagionali, aperture agenda e nuovi trattamenti. Per garantire consegne in 48 ore teniamo al massimo 6 abbonamenti attivi per provincia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Order Configurator -->
+    <section class="section" id="ordina">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Configura e invia il brief</p>
+            <h2>Prepara il tuo ordine in due minuti.</h2>
+          </div>
+          <p class="section-intro">
+            Compila i dati essenziali del tuo studio. Il riepilogo si aggiorna in tempo reale e puoi inviarlo subito via email o copiarlo per WhatsApp.
+          </p>
+        </div>
+
+        <div class="order-layout">
+          <form class="order-form" id="order-form" novalidate>
+            <fieldset class="form-group">
+              <legend class="field-label">1. Scegli il pacchetto</legend>
+              <div class="plan-picker" role="radiogroup" aria-label="Selezione pacchetto">
+                <label class="picker-option">
+                  <input type="radio" name="plan" value="singolo" />
+                  <span class="picker-box">
+                    <strong>Singolo</strong>
+                    <small>1 video · €50</small>
+                  </span>
+                </label>
+                <label class="picker-option">
+                  <input type="radio" name="plan" value="lancio" />
+                  <span class="picker-box">
+                    <strong>Lancio</strong>
+                    <small>3 video · €139</small>
+                  </span>
+                </label>
+                <label class="picker-option">
+                  <input type="radio" name="plan" value="crescita" />
+                  <span class="picker-box">
+                    <strong>Crescita</strong>
+                    <small>5 video · €245</small>
+                  </span>
+                </label>
+                <label class="picker-option">
+                  <input type="radio" name="plan" value="completo" checked />
+                  <span class="picker-box">
+                    <strong>Completo</strong>
+                    <small>10 video · €400</small>
+                  </span>
+                </label>
+                <label class="picker-option">
+                  <input type="radio" name="plan" value="mensile" />
+                  <span class="picker-box">
+                    <strong>Mensile</strong>
+                    <small>8/mese · €340</small>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="field-label" for="business-name">2. Nome attività o studio *</label>
+                <input class="field-input" id="business-name" name="businessName" type="text" placeholder="Es. Studio Dentistico Cavour" required />
+              </div>
+
+              <div class="form-group">
+                <label class="field-label" for="business-sector">Settore *</label>
+                <select class="field-input" id="business-sector" name="sector">
+                  <option value="Dentista">Studio Dentistico</option>
+                  <option value="Fisioterapista / Osteopata">Fisioterapia / Osteopatia</option>
+                  <option value="Parrucchiere / Barber">Parrucchiere / Barber</option>
+                  <option value="Tatuatore / Piercing">Studio Tatuaggi / Piercing</option>
+                  <option value="Centro Estetico / Benessere">Centro Estetico / Benessere</option>
+                  <option value="Altro">Altra attività locale</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="field-label" for="business-address">3. Città e indirizzo da citare nei video *</label>
+                <input class="field-input" id="business-address" name="address" type="text" placeholder="Es. Via Cavour 7, Milano" required />
+              </div>
+
+              <div class="form-group">
+                <label class="field-label" for="contact-info">Tuo nome &amp; telefono / email *</label>
+                <input class="field-input" id="contact-info" name="contact" type="text" placeholder="Es. Marco Rossi · 333 1234567" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="field-label" for="video-topics">4. Di cosa vuoi parlare nei video?</label>
+              <textarea class="field-input field-textarea" id="video-topics" name="topics" rows="3" placeholder="Es. Presentazione studio con due presentatrici, prima visita e igiene orale, orari lun–sab, prenotazione via WhatsApp..."></textarea>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="field-label">5. Opzioni aggiuntive (facoltative)</legend>
+              <div class="addons-list">
+                <label class="addon-row">
+                  <input type="checkbox" id="addon-express" name="express" />
+                  <span class="addon-text">
+                    <strong>Consegna prioritaria 24 ore</strong>
+                    <small>Salta la coda e ricevi il primo video (o i primi 3) entro domani.</small>
+                  </span>
+                  <span class="addon-price">+€20</span>
+                </label>
+
+                <label class="addon-row" id="addon-horizontal-row">
+                  <input type="checkbox" id="addon-horizontal" name="horizontal" />
+                  <span class="addon-text">
+                    <strong>Adattamento orizzontale 16:9 (Sito &amp; TV sala d'attesa)</strong>
+                    <small id="addon-horizontal-note">Incluso gratis nei pacchetti Crescita, Completo e Mensile.</small>
+                  </span>
+                  <span class="addon-price" id="addon-horizontal-price">Incluso</span>
+                </label>
+
+                <label class="addon-row">
+                  <input type="checkbox" id="addon-script-preview" name="scriptPreview" checked />
+                  <span class="addon-text">
+                    <strong>Approvazione scritta degli script prima del rendering</strong>
+                    <small>Ricevi i testi via email o WhatsApp e dai l'ok prima che produciamo i video.</small>
+                  </span>
+                  <span class="addon-price addon-free">Gratis</span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+
+          <!-- Sticky Summary Card -->
+          <aside class="summary-card" aria-live="polite">
+            <div class="summary-header">
+              <span class="summary-kicker">Riepilogo ordine</span>
+              <h3 id="summary-plan-name">Pacchetto Completo</h3>
+              <p id="summary-plan-sub">10 video Full HD · €40 / video</p>
+            </div>
+
+            <dl class="summary-lines">
+              <div class="summary-line">
+                <dt>Base pacchetto</dt>
+                <dd id="summary-base">€400</dd>
+              </div>
+              <div class="summary-line" id="summary-express-line" hidden>
+                <dt>Consegna prioritaria 24h</dt>
+                <dd>+€20</dd>
+              </div>
+              <div class="summary-line" id="summary-horiz-line" hidden>
+                <dt>Formato extra 16:9</dt>
+                <dd>+€15</dd>
+              </div>
+              <div class="summary-line summary-saving" id="summary-saving-line">
+                <dt>Risparmio vs singolo</dt>
+                <dd id="summary-saving">-€100</dd>
+              </div>
+            </dl>
+
+            <div class="summary-total">
+              <div>
+                <span>Totale stimato</span>
+                <small id="summary-delivery">Consegna: 4–5 giorni lavorativi</small>
+              </div>
+              <strong id="summary-total-price">€400</strong>
+            </div>
+
+            <div class="summary-actions">
+              <button type="button" class="btn btn-accent btn-full" id="send-email-btn">Invia richiesta via Email</button>
+              <button type="button" class="btn btn-outline-light btn-full" id="copy-brief-btn">Copia riepilogo per WhatsApp</button>
+              <a href="#" class="btn btn-pay btn-full" id="stripe-pay-btn" hidden target="_blank" rel="noopener noreferrer">Paga subito con carta</a>
+            </div>
+
+            <p class="summary-footnote" id="summary-feedback">
+              Nessun addebito automatico: riceviamo il brief, verifichiamo i dettagli e partiamo subito dopo la tua conferma.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-bordered" id="domande">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">Domande frequenti</p>
+          <h2>Risposte dirette, senza asterischi.</h2>
+          <p>
+            Hai un caso particolare o più sedi da promuovere? Scrivici a
+            <a href="mailto:ciao@vetrinastudio.it" class="inline-link js-contact-email">ciao@vetrinastudio.it</a>
+            e ti rispondiamo in giornata.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Come vengono realizzati i video? Devo metterci la faccia o filmarmi?</summary>
+            <div class="faq-body">
+              <p>
+                No, non devi filmare nulla e non devi comparire in camera. Produciamo i video con presentatori digitali di alta qualità e voci naturali in italiano, pensati come veri conduttori che presentano il tuo studio, la tua via e i tuoi servizi. Se hai già foto del locale o del team, le integriamo volentieri nel montaggio.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>I presentatori sembrano finti o "robotici"?</summary>
+            <div class="faq-body">
+              <p>
+                Curiamo ritmo, pause, pronuncia italiana e inquadratura in modo che il video risulti pulito, sobrio e credibile — esattamente come uno spot breve da social o da schermo in sala d'attesa. In più, non facciamo mai finta che il presentatore sia il medico o il titolare: parla sempre come voce presentatrice dello studio.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso approvare il testo o chiedere modifiche?</summary>
+            <div class="faq-body">
+              <p>
+                Sempre. Prima di esportare i video ti mandiamo gli script per l'approvazione, così verifichi indirizzo, nomi dei trattamenti e tono. Dopo la consegna hai comunque 1 revisione inclusa (2 sui pacchetti Crescita e Completo) su testo, sottotitoli o dettagli grafici.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>In che formato ricevo i video e dove posso pubblicarli?</summary>
+            <div class="faq-body">
+              <p>
+                Ricevi file MP4 in Full HD 1080p pronti da caricare ovunque senza watermark: Instagram Reels, TikTok, Facebook, YouTube Shorts, scheda Google Business (Google Maps), stato WhatsApp Business e sito web. I pacchetti Crescita e Completo includono anche la versione 16:9 perfetta per lo schermo in sala d'attesa.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Come funziona l'upgrade da 1 video a 10 video?</summary>
+            <div class="faq-body">
+              <p>
+                Semplice: ordini 1 video Singolo a €50 per toccare con mano la qualità. Se entro 14 giorni dalla consegna decidi di fare il Pacchetto Completo da 10 video (€400), i €50 iniziali vengono scalati interamente e versi solo €350 per gli altri 9 video.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Come si paga e in quanto tempo consegnate?</summary>
+            <div class="faq-body">
+              <p>
+                Per il video singolo pagamento alla conferma dell'ordine; per i pacchetti da 5 e 10 video è possibile dividere 50% all'avvio e 50% alla consegna finale. I tempi standard sono 48 ore per il video singolo, 72 ore per 3 video e 4–5 giorni lavorativi per il pacchetto da 10 video.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-mark-row">
+            <img src="assets/avatar.jpg" alt="Monogramma Vetrina Studio" class="footer-avatar" width="44" height="44" />
+            <div>
+              <span class="brand-wordmark brand-wordmark-light">Vetrina<span class="brand-dot">.</span></span>
+              <span class="footer-sub">Studio Video per Attività Locali</span>
+            </div>
+          </div>
+          <p class="footer-note">
+            Produzione rapida di video brevi per studi dentistici, fisioterapisti, parrucchieri, tatuatori e centri del benessere in tutta Italia.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigazione</h4>
+          <ul>
+            <li><a href="#settori">Settori</a></li>
+            <li><a href="#come-funziona">Come funziona</a></li>
+            <li><a href="#pacchetti">Pacchetti e prezzi</a></li>
+            <li><a href="#ordina">Configura ordine</a></li>
+            <li><a href="#domande">Domande frequenti</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contatti</h4>
+          <ul>
+            <li><a href="mailto:ciao@vetrinastudio.it" class="js-contact-email">ciao@vetrinastudio.it</a></li>
+            <li id="footer-whatsapp-row" hidden><a href="#" id="footer-whatsapp-link" target="_blank" rel="noopener noreferrer">WhatsApp diretto</a></li>
+            <li>Operativi su tutta Italia · Consegna digitale</li>
+            <li>Lun–Ven · 09:00 – 19:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Vetrina Studio. Tutti i diritti riservati.</p>
+        <p class="footer-legal" id="footer-legal-info">Dati fiscali e informativa privacy da completare prima della pubblicazione online.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
