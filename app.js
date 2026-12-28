@@ -6,7 +6,18 @@ const VETRIX_CONFIG = {
   brandName: "VAETRIX",
   contactEmail: "vaetrix.rix@gmail.com",
   whatsappNumber: "",
-  stripeLinks: { prova: "", start: "", pro: "", dominio: "", presenza: "", crescita: "", dominio_m: "", scala: "" },
+  stripeLinks: {
+    prova: "https://buy.stripe.com/eVqfZgesKcWX9ve6kY3wQ00",
+    start: "https://buy.stripe.com/3cIdR898qe119ve6kY3wQ01",
+    pro: "https://buy.stripe.com/aFa5kC5We6yzbDmgZC3wQ02",
+    dominio: "https://buy.stripe.com/9B65kC5We4qr36Q8t63wQ03",
+    presenza: "https://buy.stripe.com/3cI7sK4Sa3mnazi9xa3wQ04",
+    crescita: "https://buy.stripe.com/dRm7sKdoGg998ra5gU3wQ05",
+    dominio_m: "https://buy.stripe.com/7sYeVc84mg99fTC38M3wQ06",
+    scala: "https://buy.stripe.com/9B6aEW5WeaOP36QbFi3wQ07",
+    bundle_ads: "https://buy.stripe.com/bJeeVc2K23mnazi6kY3wQ08",
+    ads_addon: "https://buy.stripe.com/aFafZg2K2cWX0YIaBe3wQ09",
+  },
 };
 
 const PLANS_ONETIME = [
@@ -558,8 +569,63 @@ const VERTICALS = {
   const modeTabs = document.querySelectorAll(".mode-tab");
   const optAds = document.getElementById("opt-ads");
   const optExpress = document.getElementById("opt-express");
+  const optExpressPrice = optExpress ? optExpress.closest(".addon")?.querySelector(".addon-val") : null;
   const optTv = document.getElementById("opt-tv");
   const optTvPrice = document.getElementById("opt-tv-price");
+  const btnStripe = document.getElementById("btn-stripe");
+  const btnEmail = document.getElementById("btn-email");
+  const sumBtns = btnStripe ? btnStripe.parentElement : null;
+
+  // Promote live Stripe Checkout as primary CTA when Payment Links are configured
+  let btnStripeAds = null;
+  let sumFoot = null;
+  if (btnStripe && sumBtns && Object.values(VETRIX_CONFIG.stripeLinks).some(Boolean)) {
+    btnStripe.classList.remove("btn-ivory");
+    btnStripe.classList.add("btn-gold");
+    if (btnEmail) {
+      btnEmail.classList.remove("btn-gold");
+      btnEmail.classList.add("btn-ivory");
+      btnEmail.textContent = "Oppure blocca via Email →";
+    }
+    sumBtns.prepend(btnStripe);
+
+    btnStripeAds = document.createElement("a");
+    btnStripeAds.id = "btn-stripe-ads";
+    btnStripeAds.className = "btn btn-outline-dark btn-full";
+    btnStripeAds.target = "_blank";
+    btnStripeAds.rel = "noopener noreferrer";
+    btnStripeAds.hidden = true;
+    btnStripe.insertAdjacentElement("afterend", btnStripeAds);
+
+    sumFoot = document.createElement("p");
+    sumFoot.className = "sum-foot";
+    sumBtns.insertAdjacentElement("afterend", sumFoot);
+  }
+
+  function buildStripeUrl(baseUrl, planTag) {
+    if (!baseUrl) return "#";
+    try {
+      const u = new URL(baseUrl);
+      u.searchParams.set("locale", "it");
+      const contact = (document.getElementById("f-contact")?.value || "").trim();
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact)) {
+        u.searchParams.set("prefilled_email", contact);
+      }
+      const rawName = (document.getElementById("f-name")?.value || "").trim();
+      const slug = rawName
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 40);
+      const ref = [verticalKey, planTag, slug].filter(Boolean).join("_").slice(0, 120);
+      if (ref) u.searchParams.set("client_reference_id", ref);
+      return u.toString();
+    } catch {
+      return baseUrl;
+    }
+  }
 
   function findPlan(mode, id) {
     const arr = mode === "onetime" ? PLANS_ONETIME : PLANS_MONTHLY;
@@ -600,7 +666,15 @@ const VERTICALS = {
   function updateSummary() {
     const plan = findPlan(orderMode, currentPlanId);
     const adsOn = optAds.checked;
-    const expOn = optExpress.checked;
+    const includesExpress = plan.id === "scala";
+
+    if (includesExpress) {
+      optExpress.checked = true; optExpress.disabled = true;
+      if (optExpressPrice) { optExpressPrice.textContent = "Incluso"; optExpressPrice.classList.add("addon-free"); }
+    } else {
+      if (optExpress.disabled) { optExpress.disabled = false; optExpress.checked = false; }
+      if (optExpressPrice) { optExpressPrice.textContent = "+€20"; optExpressPrice.classList.remove("addon-free"); }
+    }
 
     if (plan.includesTv) {
       optTv.checked = true; optTv.disabled = true;
@@ -610,14 +684,15 @@ const VERTICALS = {
       optTvPrice.textContent = "+€15"; optTvPrice.classList.remove("addon-free");
     }
 
+    const expOn = !includesExpress && optExpress.checked;
     const tvCost = !plan.includesTv && optTv.checked ? 15 : 0;
     const expCost = expOn ? 20 : 0;
     const isBundle = orderMode === "monthly" && plan.id === "crescita" && adsOn;
     const adsCost = adsOn ? (isBundle ? 210 : 250) : 0;
     const total = plan.price + tvCost + expCost + adsCost;
 
-    setText("sum-title", `${plan.name} · ${plan.kicker.split(" · ")[0]}`);
-    setText("sum-sub", plan.unit);
+    setText("sum-title", isBundle ? "Agenda Piena · 8 Video + Ads" : `${plan.name} · ${plan.kicker.split(" · ")[0]}`);
+    setText("sum-sub", isBundle ? "Bundle risparmio -€40/m · Zero vincoli" : plan.unit);
     setText("sum-base", `€${plan.price}${orderMode === "monthly" ? "/m" : ""}`);
     document.getElementById("sum-ads-row").hidden = !adsOn;
     setText("sum-ads-val", isBundle ? "+€210/m (Bundle €550)" : "+€250/m");
@@ -625,13 +700,54 @@ const VERTICALS = {
     document.getElementById("sum-tv-row").hidden = tvCost === 0;
     document.getElementById("sum-save-row").hidden = plan.saving <= 0;
     setText("sum-save", `-€${plan.saving}`);
-    setText("sum-eta", expOn ? "Express 24h" : plan.eta);
+    setText("sum-eta", expOn || includesExpress ? "Express 24h" : plan.eta);
     setText("sum-total", `€${total}${orderMode === "monthly" ? "/m" : ""}`);
+
+    if (btnStripe) {
+      const linkKey = isBundle ? "bundle_ads" : plan.id;
+      const baseUrl = VETRIX_CONFIG.stripeLinks[linkKey] || "";
+      if (baseUrl) {
+        const checkoutPrice = isBundle ? "€550/m" : `€${plan.price}${orderMode === "monthly" ? "/m" : ""}`;
+        btnStripe.hidden = false;
+        btnStripe.href = buildStripeUrl(baseUrl, linkKey);
+        btnStripe.textContent = `Paga ora con carta · ${checkoutPrice} →`;
+      } else {
+        btnStripe.hidden = true;
+      }
+
+      if (btnStripeAds) {
+        const showSeparateAds = adsOn && orderMode === "onetime" && Boolean(VETRIX_CONFIG.stripeLinks.ads_addon);
+        btnStripeAds.hidden = !showSeparateAds;
+        if (showSeparateAds) {
+          btnStripeAds.href = buildStripeUrl(VETRIX_CONFIG.stripeLinks.ads_addon, "ads_addon");
+          btnStripeAds.textContent = "Attiva anche Ads Locali · €250/m →";
+        }
+      }
+
+      if (sumFoot) {
+        const checkoutOptional = [];
+        if (adsOn && orderMode === "monthly" && !isBundle) checkoutOptional.push("Ads Locali (+€250/m)");
+        if (expOn) checkoutOptional.push("Express 24h (+€20)");
+        if (tvCost > 0) checkoutOptional.push("Formato 16:9 TV (+€15)");
+
+        if (checkoutOptional.length > 0) {
+          sumFoot.textContent = `Spunta ${checkoutOptional.join(" e ")} al checkout Stripe · Carta, Apple Pay, Google Pay.`;
+        } else if (adsOn && orderMode === "onetime") {
+          sumFoot.textContent = "Video una tantum e Ads mensili si attivano dai 2 link sopra · Carta, Apple Pay, Google Pay.";
+        } else {
+          sumFoot.textContent = "Checkout sicuro Stripe · Carta, Apple Pay, Google Pay · Approvi gli script prima.";
+        }
+      }
+    }
   }
 
   optAds.addEventListener("change", updateSummary);
   optExpress.addEventListener("change", updateSummary);
   optTv.addEventListener("change", updateSummary);
+  ["f-name", "f-contact"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("input", updateSummary);
+  });
 
   let toastT = null;
   const toastEl = document.getElementById("toast");
@@ -651,7 +767,8 @@ const VERTICALS = {
 
   function composeBrief() {
     const plan = findPlan(orderMode, currentPlanId);
-    const adsOn = optAds.checked, expOn = optExpress.checked;
+    const includesExpress = plan.id === "scala";
+    const adsOn = optAds.checked, expOn = !includesExpress && optExpress.checked;
     const tvCost = !plan.includesTv && optTv.checked ? 15 : 0;
     const isBundle = orderMode === "monthly" && plan.id === "crescita" && adsOn;
     const total = plan.price + tvCost + (expOn ? 20 : 0) + (adsOn ? (isBundle ? 210 : 250) : 0);
@@ -662,7 +779,7 @@ const VERTICALS = {
         `VAETRIX — ${orderMode === "monthly" ? "MENSILE" : "UNA TANTUM"}`,
         `Pacchetto: ${plan.name} (€${plan.price})`,
         `Ads Locali: ${adsOn ? (isBundle ? "Bundle €550/m" : "+€250/m") : "No"}`,
-        `Express 24h: ${expOn ? "Sì" : "No"} | 16:9 TV: ${plan.includesTv || tvCost ? "Sì" : "No"}`,
+        `Express 24h: ${includesExpress || expOn ? "Sì" : "No"} | 16:9 TV: ${plan.includesTv || tvCost ? "Sì" : "No"}`,
         `TOTALE: €${total}${orderMode === "monthly" ? "/m" : ""}`,
         ``,
         `Studio: ${name}`,
