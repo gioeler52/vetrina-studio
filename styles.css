@@ -1608,9 +1608,11 @@ fieldset.f-group {
 }
 
 .sum-foot {
-  margin: 14px 0 0;
-  font-size: 0.78rem;
+  margin: 12px 0 0;
+  font-size: 0.74rem;
+  line-height: 1.45;
   color: var(--on-dark-2);
+  text-align: center;
 }
 
 /* FAQ */
